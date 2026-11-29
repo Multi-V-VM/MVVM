@@ -1,0 +1,272 @@
+{
+  "provider": "zhipu",
+  "endpoint": "https://api.z.ai/api/anthropic/v1/messages",
+  "requested_model": "glm-5.3",
+  "max_turns": 24,
+  "max_output_tokens": 8192,
+  "reasoning_effort": "high",
+  "calls": 14,
+  "inputTokens": 50405,
+  "outputTokens": 15657,
+  "api_ms": 231554.891385,
+  "total_ms": 232044.398028,
+  "version": "v25.0.0-pre",
+  "arch": "wasm32",
+  "status": "prediction_written_ungraded",
+  "turns": [
+    {
+      "turn": 0,
+      "returned_model": "glm-5.3",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 1008,
+        "output_tokens": 39,
+        "cache_read_input_tokens": 0,
+        "server_tool_use": {
+          "web_search_requests": 0
+        },
+        "service_tier": "standard"
+      },
+      "api_ms": 5933.41137,
+      "tool_names": [
+        "list_files",
+        "list_files"
+      ]
+    },
+    {
+      "turn": 1,
+      "returned_model": "glm-5.3",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 270,
+        "output_tokens": 24,
+        "cache_read_input_tokens": 960,
+        "server_tool_use": {
+          "web_search_requests": 0
+        },
+        "service_tier": "standard"
+      },
+      "api_ms": 4958.024377,
+      "tool_names": [
+        "read_file"
+      ]
+    },
+    {
+      "turn": 2,
+      "returned_model": "glm-5.3",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 20,
+        "output_tokens": 31,
+        "cache_read_input_tokens": 3456,
+        "server_tool_use": {
+          "web_search_requests": 0
+        },
+        "service_tier": "standard"
+      },
+      "api_ms": 3227.286218,
+      "tool_names": [
+        "read_file"
+      ]
+    },
+    {
+      "turn": 3,
+      "returned_model": "glm-5.3",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 4544,
+        "output_tokens": 32,
+        "cache_read_input_tokens": 1216,
+        "server_tool_use": {
+          "web_search_requests": 0
+        },
+        "service_tier": "standard"
+      },
+      "api_ms": 2137.550287,
+      "tool_names": [
+        "read_file"
+      ]
+    },
+    {
+      "turn": 4,
+      "returned_model": "glm-5.3",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 2236,
+        "output_tokens": 603,
+        "cache_read_input_tokens": 5696,
+        "server_tool_use": {
+          "web_search_requests": 0
+        },
+        "service_tier": "standard"
+      },
+      "api_ms": 12014.557506,
+      "tool_names": [
+        "list_files",
+        "read_file"
+      ]
+    },
+    {
+      "turn": 5,
+      "returned_model": "glm-5.3",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 2450,
+        "output_tokens": 2054,
+        "cache_read_input_tokens": 7872,
+        "server_tool_use": {
+          "web_search_requests": 0
+        },
+        "service_tier": "standard"
+      },
+      "api_ms": 25087.962899,
+      "tool_names": [
+        "read_file"
+      ]
+    },
+    {
+      "turn": 6,
+      "returned_model": "glm-5.3",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 4352,
+        "output_tokens": 32,
+        "cache_read_input_tokens": 10304,
+        "server_tool_use": {
+          "web_search_requests": 0
+        },
+        "service_tier": "standard"
+      },
+      "api_ms": 4615.722199,
+      "tool_names": [
+        "read_file"
+      ]
+    },
+    {
+      "turn": 7,
+      "returned_model": "glm-5.3",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 3141,
+        "output_tokens": 70,
+        "cache_read_input_tokens": 14592,
+        "server_tool_use": {
+          "web_search_requests": 0
+        },
+        "service_tier": "standard"
+      },
+      "api_ms": 3312.363387,
+      "tool_names": [
+        "read_file"
+      ]
+    },
+    {
+      "turn": 8,
+      "returned_model": "glm-5.3",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 12387,
+        "output_tokens": 3255,
+        "cache_read_input_tokens": 7872,
+        "server_tool_use": {
+          "web_search_requests": 0
+        },
+        "service_tier": "standard"
+      },
+      "api_ms": 52309.798029,
+      "tool_names": [
+        "list_files",
+        "read_file"
+      ]
+    },
+    {
+      "turn": 9,
+      "returned_model": "glm-5.3",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 7964,
+        "output_tokens": 1196,
+        "cache_read_input_tokens": 17728,
+        "server_tool_use": {
+          "web_search_requests": 0
+        },
+        "service_tier": "standard"
+      },
+      "api_ms": 18456.256579,
+      "tool_names": [
+        "read_file"
+      ]
+    },
+    {
+      "turn": 10,
+      "returned_model": "glm-5.3",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 1809,
+        "output_tokens": 1927,
+        "cache_read_input_tokens": 25664,
+        "server_tool_use": {
+          "web_search_requests": 0
+        },
+        "service_tier": "standard"
+      },
+      "api_ms": 26138.039372,
+      "tool_names": [
+        "read_file"
+      ]
+    },
+    {
+      "turn": 11,
+      "returned_model": "glm-5.3",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 3692,
+        "output_tokens": 1314,
+        "cache_read_input_tokens": 27456,
+        "server_tool_use": {
+          "web_search_requests": 0
+        },
+        "service_tier": "standard"
+      },
+      "api_ms": 15276.829333,
+      "tool_names": [
+        "read_file"
+      ]
+    },
+    {
+      "turn": 12,
+      "returned_model": "glm-5.3",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 2177,
+        "output_tokens": 2117,
+        "cache_read_input_tokens": 31104,
+        "server_tool_use": {
+          "web_search_requests": 0
+        },
+        "service_tier": "standard"
+      },
+      "api_ms": 28198.871466,
+      "tool_names": [
+        "read_file"
+      ]
+    },
+    {
+      "turn": 13,
+      "returned_model": "glm-5.3",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 4355,
+        "output_tokens": 2963,
+        "cache_read_input_tokens": 33280,
+        "server_tool_use": {
+          "web_search_requests": 0
+        },
+        "service_tier": "standard"
+      },
+      "api_ms": 29888.218363,
+      "tool_names": []
+    }
+  ],
+  "inference": "retrieval-and-patch; ungraded"
+}

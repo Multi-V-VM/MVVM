@@ -1,0 +1,62 @@
+
+
+ NAS Parallel Benchmarks 3.0 structured OpenMP C version - LU Benchmark
+
+ Size:  33x 33x 33
+ Iterations: 300
+ Time step    1
+ Time step   20
+ Time step   40
+ Time step   60
+ Time step   80
+ Time step  100
+ Time step  120
+ Time step  140
+ Time step  160
+ Time step  180
+ Time step  200
+ Time step  220
+ Time step  240
+ Time step  260
+ Time step  280
+ Time step  300
+
+ Verification being performed for class W
+ Accuracy setting for epsilon =  1.0000000000000e-08
+ Comparison of RMS-norms of residual
+           0   1.2365116381922e+01 1.2365116381920e+01 1.4624458085599e-13
+           1   1.3172284777985e+00 1.3172284777990e+00 3.7894433675282e-13
+           2   2.5501207130948e+00 2.5501207130950e+00 8.9858503993923e-14
+           3   2.3261877502524e+00 2.3261877502520e+00 1.8308133219259e-13
+           4   2.8267994441886e+01 2.8267994441890e+01 1.5232382288591e-13
+ Comparison of RMS-norms of solution error
+           0   4.8678771442162e-01 4.8678771442160e-01 5.1202004825553e-14
+           1   5.0646528809815e-02 5.0646528809820e-02 9.3027282845877e-14
+           2   9.2818181019598e-02 9.2818181019600e-02 1.6596257648511e-14
+           3   8.5701265427329e-02 8.5701265427330e-02 9.8778594698173e-15
+           4   1.0842774177923e+00 1.0842774177920e+00 2.5209130447384e-13
+ Comparison of surface integral
+               1.1613993110230e+01 1.1613993110230e+01 3.0589941332677e-14
+ Verification Successful
+
+
+ LU Benchmark Completed
+ Class           =                        W
+ Size            =               33x 33x 33
+ Iterations      =                      300
+ Threads         =                        1
+ Time in seconds =                     1.89
+ Mop/s total     =                  9561.74
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =           3.0 structured
+ Compile date    =              30 Sep 2026
+
+ Compile options:
+    CC           = cc
+    CLINK        = cc
+    C_LIB        = (none)
+    C_INC        = -I../common
+    CFLAGS       = -O3 
+    CLINKFLAGS   = (none)
+    RAND         = (none)

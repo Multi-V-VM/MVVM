@@ -1,0 +1,29 @@
+{
+  "runtime": "wasix",
+  "instance_id": "django__django-10914",
+  "prediction_written": true,
+  "official_evaluation": false,
+  "command": [
+    "/root/MVVM/artifact/tools/swebench-venv/bin/python",
+    "-m",
+    "swebench.harness.run_evaluation",
+    "--dataset_name",
+    "/root/MVVM/artifact/result/ipdps_glm53/evaluation_tasks.json",
+    "--predictions_path",
+    "/root/MVVM/artifact/result/ipdps_glm53/wasix_10/django__django-10914/prediction.jsonl",
+    "--instance_ids",
+    "django__django-10914",
+    "--max_workers",
+    "1",
+    "--timeout",
+    "900",
+    "--run_id",
+    "mvvm-glm53-wasix-django__django-10914-20260930",
+    "--report_dir",
+    "/root/MVVM/artifact/result/ipdps_glm53/evaluation/wasix/django__django-10914"
+  ],
+  "returncode": 0,
+  "wall_s": 31.32172701199306,
+  "reports": [],
+  "status": "evaluation_error"
+}

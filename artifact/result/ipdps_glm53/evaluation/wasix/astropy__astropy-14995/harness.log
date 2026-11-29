@@ -1,0 +1,22 @@
+Running 1 instances...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:21<00:00, 21.41s/it]1 ran successfully, 0 failed: 100%|██████████| 1/1 [00:21<00:00, 21.41s/it]1 ran successfully, 0 failed: 100%|██████████| 1/1 [00:21<00:00, 21.41s/it]
+Error in evaluation for astropy__astropy-14995: >>>>> Patch Apply Failed:
+patching file CHANGES.rst
+patch: **** malformed patch at line 23:  
+
+
+Check (logs/run_evaluation/mvvm-glm53-wasix-astropy__astropy-14995-20260930/glm-5.3/astropy__astropy-14995/run_instance.log) for more information.
+All instances run.
+Total instances: 1
+Instances submitted: 1
+Instances completed: 0
+Instances incomplete: 0
+Instances resolved: 0
+Instances unresolved: 0
+Instances with likely infrastructure failures: 0
+Instances with ambiguous failures: 0
+Instances with empty patches: 0
+Instances with errors: 1
+Unstopped containers: 0
+Unremoved images: 1
+Report written to /root/MVVM/artifact/result/ipdps_glm53/evaluation/wasix/astropy__astropy-14995/glm-5.3.mvvm-glm53-wasix-astropy__astropy-14995-20260930.json

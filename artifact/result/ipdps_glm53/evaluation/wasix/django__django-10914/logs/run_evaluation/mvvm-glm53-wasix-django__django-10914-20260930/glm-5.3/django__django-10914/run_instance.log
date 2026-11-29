@@ -1,0 +1,29 @@
+2026-09-30 19:08:37,956 - INFO - Creating container for django__django-10914...
+2026-09-30 19:08:38,558 - INFO - Container for django__django-10914 created: 15676f93cf0590138d1a69eb7b597819ecb99952464d8d295824a2f75c495da0
+2026-09-30 19:08:38,855 - INFO - Container for django__django-10914 started: 15676f93cf0590138d1a69eb7b597819ecb99952464d8d295824a2f75c495da0
+2026-09-30 19:08:38,855 - INFO - Intermediate patch for django__django-10914 written to logs/run_evaluation/mvvm-glm53-wasix-django__django-10914-20260930/glm-5.3/django__django-10914/patch.diff, now applying to container...
+2026-09-30 19:08:38,918 - INFO - Failed to apply patch to container: git apply --verbose
+2026-09-30 19:08:39,888 - INFO - Failed to apply patch to container: git apply --verbose --3way
+2026-09-30 19:08:40,265 - INFO - Failed to apply patch to container: git apply --verbose --reject
+2026-09-30 19:08:40,405 - INFO - Failed to apply patch to container: patch --batch --forward --fuzz=5 -p1 -i
+2026-09-30 19:08:40,432 - INFO - >>>>> Patch Apply Failed:
+patching file django/conf/global_settings.py
+patch: **** malformed patch at line 13: diff --git a/docs/ref/settings.txt b/docs/ref/settings.txt
+
+
+2026-09-30 19:08:40,433 - INFO - Traceback (most recent call last):
+  File "/root/MVVM/artifact/tools/swebench-venv/lib/python3.14/site-packages/swebench/harness/run_evaluation.py", line 333, in run_instance
+    raise EvaluationError(
+    ...<3 lines>...
+    )
+swebench.harness.utils.EvaluationError: Error in evaluation for django__django-10914: >>>>> Patch Apply Failed:
+patching file django/conf/global_settings.py
+patch: **** malformed patch at line 13: diff --git a/docs/ref/settings.txt b/docs/ref/settings.txt
+
+
+Check (logs/run_evaluation/mvvm-glm53-wasix-django__django-10914-20260930/glm-5.3/django__django-10914/run_instance.log) for more information.
+
+2026-09-30 19:08:40,433 - INFO - Attempting to stop container sweb.eval.django__django-10914.mvvm-glm53-wasix-django__django-10914-20260930...
+2026-09-30 19:08:56,520 - INFO - Container sweb.eval.django__django-10914.mvvm-glm53-wasix-django__django-10914-20260930 stopped successfully.
+2026-09-30 19:08:56,521 - INFO - Attempting to remove container sweb.eval.django__django-10914.mvvm-glm53-wasix-django__django-10914-20260930...
+2026-09-30 19:08:56,819 - INFO - Container sweb.eval.django__django-10914.mvvm-glm53-wasix-django__django-10914-20260930 removed successfully.

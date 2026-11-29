@@ -1,0 +1,13 @@
+Memory required:  31273K.
+
+
+LINPACK benchmark, Double precision.
+Machine precision:  15 digits.
+Array size 2000 X 2000.
+Average rolled and unrolled performance:
+
+    Reps Time(s) DGEFA   DGESL  OVERHEAD    KFLOPS
+----------------------------------------------------
+VALIDATE max_error=7.36299909931e-13
+       2   0.53  85.16%   0.71%  14.13%  5915842.609
+

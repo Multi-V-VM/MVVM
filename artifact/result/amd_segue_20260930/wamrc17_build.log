@@ -1,0 +1,7 @@
+[  1%] Building C object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm.c.o
+[  2%] Building CXX object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra.cpp.o
+[ 62%] Built target vmlib
+[ 63%] Linking CXX static library libaotclib.a
+[ 97%] Built target aotclib
+[ 98%] Linking CXX executable wamrc
+[100%] Built target wamrc

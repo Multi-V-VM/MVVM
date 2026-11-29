@@ -1,0 +1,62 @@
+diff --git a/CHANGES.rst b/CHANGES.rst
+index 1c5aa3c..b0f5a71 100644
+--- a/CHANGES.rst
++++ b/CHANGES.rst
+@@ -368,6 +368,10 @@ astropy.io.fits
+ 
+ - Fixed potential problems with the compression module [#6732]
+ 
++- Fixed writing of ``D`` format columns in ASCII tables: the exponent
++  separator of floating point values is now correctly written as ``D``
++  instead of ``E``. [#6006]
++
+ astropy.io.misc
+ ^^^^^^^^^^^^^^^
+ 
+diff --git a/astropy/io/fits/fitsrec.py b/astropy/io/fits/fitsrec.py
+index 4e5ff1f..8e2e55c 100644
+--- a/astropy/io/fits/fitsrec.py
++++ b/astropy/io/fits/fitsrec.py
+@@ -1261,7 +1261,9 @@ class FITS_rec(np.recarray):
+ 
+         # Replace exponent separator in floating point numbers
+         if 'D' in format:
+-            output_field.replace(encode_ascii('E'), encode_ascii('D'))
++            output_field[:] = output_field.replace(encode_ascii('E'),
++                                                   encode_ascii('D'))
+ 
+ 
+ def _get_recarray_field(array, key):
+diff --git a/astropy/io/fits/tests/test_table.py b/astropy/io/fits/tests/test_table.py
+index c2ee5e9..77f2415 100644
+--- a/astropy/io/fits/tests/test_table.py
++++ b/astropy/io/fits/tests/test_table.py
+@@ -299,6 +299,30 @@ class TestTableFunctions(FitsTestCase):
+         assert comparerecords(hdu.data, hdul[1].data)
+         hdul.close()
+         a.close()
++
++    def test_ascii_table_d_format(self):
++        """Regression test for https://github.com/astropy/astropy/issues/6002
++
++        Ensure that floating point values in ASCII table columns that use the
++        'D' format are written with a 'D' exponent separator.
++        """
++
++        a = np.array([1.0, 2.0])
++        col = fits.Column(name='a', format='D25.17', array=a, ascii=True)
++        hdu = fits.TableHDU.from_columns([col])
++        hdu.writeto(self.temp('test.fits'))
++
++        with fits.open(self.temp('test.fits')) as hdul:
++            # The values should still round-trip correctly
++            assert (hdul[1].data['a'] == a).all()
++
++            # The raw fields written to the file should use 'D' rather than
++            # 'E' for the exponent separator
++            raw_field = np.rec.recarray.field(hdul[1].data, 'a')
++            assert raw_field[0] == b'  1.00000000000000000D+00'
++            assert raw_field[1] == b'  2.00000000000000000D+00'
+ 
+     def test_endianness(self):
+         x = np.ndarray((1,), dtype=object)

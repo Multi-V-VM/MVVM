@@ -1,0 +1,236 @@
+[  1%] Building C object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot.c.o
+[  2%] Building C object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_emit_aot_file.c.o
+[  3%] Building C object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_compiler.c.o
+[  4%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/linux/platform_init.c.o
+[  5%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_blocking_op.c.o
+[  6%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_clock.c.o
+[  7%] Building C object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_emit_compare.c.o
+[  9%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_file.c.o
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_compiler.c: In function ‘pgo_skip_loop’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_compiler.c:1019:9: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+ 1019 |         fscanf(f, "%d", &n);
+      |         ^~~~~~~~~~~~~~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_compiler.c:1023:13: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+ 1023 |             fscanf(f, "%d %lu", &func_list[i], &ip_list[i]);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 10%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_malloc.c.o
+[ 11%] Building C object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_emit_const.c.o
+[ 12%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_memmap.c.o
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_compiler.c: In function ‘aot_gen_restore_values’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_compiler.c:665:17: warning: ‘restore_value’ may be used uninitialized [-Wmaybe-uninitialized]
+  665 |         store = LLVMBuildStore(comp_ctx->builder, restore_value, value_ptr);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_compiler.c:593:18: note: ‘restore_value’ was declared here
+  593 |     LLVMValueRef restore_value, store, value_ptr;
+      |                  ^~~~~~~~~~~~~
+[ 13%] Building C object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_emit_control.c.o
+[ 14%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_sleep.c.o
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_emit_control.c: In function ‘aot_compile_op_else’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_emit_control.c:652:19: warning: unused variable ‘aot_frame’ [-Wunused-variable]
+  652 |     AOTCompFrame *aot_frame = comp_ctx->aot_frame;
+      |                   ^~~~~~~~~
+[ 15%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_socket.c.o
+[ 17%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_thread.c.o
+[ 18%] Building C object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_emit_conversion.c.o
+[ 19%] Building C object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_emit_exception.c.o
+[ 20%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_time.c.o
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_emit_exception.c: In function ‘aot_compile_emit_fence_nop’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_emit_exception.c:197:1: warning: label ‘fail’ defined but not used [-Wunused-label]
+  197 | fail:
+      | ^~~~
+[ 21%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/libc-util/libc_errno.c.o
+[ 22%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/mem-alloc/ems/ems_alloc.c.o
+[ 23%] Building C object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_emit_function.c.o
+[ 25%] Building C object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_emit_memory.c.o
+[ 26%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/mem-alloc/ems/ems_hmu.c.o
+[ 27%] Building C object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_emit_numberic.c.o
+[ 28%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/mem-alloc/ems/ems_kfc.c.o
+[ 29%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/mem-alloc/mem_alloc.c.o
+[ 30%] Building C object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_emit_parametric.c.o
+[ 31%] Building C object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_emit_table.c.o
+[ 32%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_assert.c.o
+[ 34%] Building C object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_emit_variable.c.o
+[ 35%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_bitmap.c.o
+[ 36%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_common.c.o
+[ 37%] Building C object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm.c.o
+[ 38%] Building CXX object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra.cpp.o
+[ 39%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_hashmap.c.o
+[ 40%] Building CXX object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra2.cpp.o
+[ 42%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_list.c.o
+[ 43%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_log.c.o
+[ 44%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_queue.c.o
+[ 45%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_vector.c.o
+[ 46%] Building CXX object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp.o
+[ 47%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/runtime_timer.c.o
+[ 48%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/uncommon/bh_getopt.c.o
+[ 50%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/uncommon/bh_read_file.c.o
+[ 51%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/thread-mgr/thread_manager.c.o
+[ 52%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-builtin/libc_builtin_wrapper.c.o
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-builtin/libc_builtin_wrapper.c: In function ‘strchr_wrapper’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-builtin/libc_builtin_wrapper.c:581:9: warning: assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+  581 |     ret = strchr(s, c);
+      |         ^
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-builtin/libc_builtin_wrapper.c: In function ‘memchr_wrapper’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-builtin/libc_builtin_wrapper.c:752:9: warning: assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+  752 |     res = memchr(s, c, n);
+      |         ^
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-builtin/libc_builtin_wrapper.c: In function ‘strstr_wrapper’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-builtin/libc_builtin_wrapper.c:783:17: warning: initialization discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+  783 |     char *res = strstr(s, find);
+      |                 ^~~~~~
+[ 53%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-wasi/libc_wasi_wrapper.c.o
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra2.cpp:61:26: error: ‘Level’ in namespace ‘llvm::CodeGenOpt’ does not name a type; did you mean ‘getLevel’?
+   61 | static llvm::CodeGenOpt::Level
+      |                          ^~~~~
+      |                          getLevel
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra2.cpp: In function ‘LLVMOpaqueTargetMachine* LLVMCreateTargetMachineWithOpts(LLVMTargetRef, const char*, const char*, const char*, LLVMCodeGenOptLevel, LLVMRelocMode, LLVMCodeModel, bool, const char*)’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra2.cpp:138:22: error: no matching function for call to ‘convert(LLVMCodeGenOptLevel&)’
+  138 |     auto ol = convert(opt_level);
+      |               ~~~~~~~^~~~~~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra2.cpp:138:22: note: there are 2 candidates
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra2.cpp:31:1: note: candidate 1: ‘llvm::Optional<llvm::Reloc::Model> convert(LLVMRelocMode)’
+   31 | convert(LLVMRelocMode reloc_mode)
+      | ^~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra2.cpp:31:23: note: no known conversion for argument 1 from ‘LLVMCodeGenOptLevel’ to ‘LLVMRelocMode’
+   31 | convert(LLVMRelocMode reloc_mode)
+      |         ~~~~~~~~~~~~~~^~~~~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra2.cpp:79:1: note: candidate 2: ‘llvm::Optional<llvm::CodeModel::Model> convert(LLVMCodeModel, bool*)’
+   79 | convert(LLVMCodeModel code_model, bool *jit)
+      | ^~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra2.cpp:79:1: note: candidate expects 2 arguments, 1 provided
+[ 54%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-wasi/sandboxed-system-primitives/src/blocking_op.c.o
+[ 55%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-wasi/sandboxed-system-primitives/src/posix.c.o
+gmake[2]: *** [CMakeFiles/aotclib.dir/build.make:303: CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra2.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+[ 56%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-wasi/sandboxed-system-primitives/src/random.c.o
+[ 57%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-wasi/sandboxed-system-primitives/src/str.c.o
+[ 59%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/lib-pthread/lib_pthread_wrapper.c.o
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/lib-pthread/lib_pthread_wrapper.c: In function ‘pthread_create_wrapper’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/lib-pthread/lib_pthread_wrapper.c:568:12: warning: variable ‘stack_size’ set but not used [-Wunused-but-set-variable]
+  568 |     uint32 stack_size = 8192;
+      |            ^~~~~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/lib-pthread/lib_pthread_wrapper.c:562:19: warning: unused variable ‘module’ [-Wunused-variable]
+  562 |     wasm_module_t module = get_module(exec_env);
+      |                   ^~~~~~
+[ 60%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/lib-wasi-threads/lib_wasi_threads_wrapper.c.o
+[ 61%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/lib-wasi-threads/tid_allocator.c.o
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:45:40: error: ‘using llvm::orc::SymbolStringPtrBase::PoolEntry = using llvm::orc::SymbolStringPool::PoolMapEntry = class llvm::StringMapEntry<std::atomic<long unsigned int> >’ is protected within this context
+   45 |     using PoolEntry = SymbolStringPtr::PoolEntry;
+      |                                        ^~~~~~~~~
+In file included from /usr/lib/llvm-18/include/llvm/ExecutionEngine/Orc/ExecutorProcessControl.h:21,
+                 from /usr/lib/llvm-18/include/llvm/ExecutionEngine/Orc/Core.h:22,
+                 from /usr/lib/llvm-18/include/llvm/ExecutionEngine/Orc/IndirectionUtils.h:19,
+                 from /usr/lib/llvm-18/include/llvm/ExecutionEngine/Orc/CompileOnDemandLayer.h:21,
+                 from /usr/lib/llvm-18/include/llvm/ExecutionEngine/Orc/LLJIT.h:16,
+                 from /root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:16:
+/usr/lib/llvm-18/include/llvm/ExecutionEngine/Orc/SymbolStringPool.h:106:9: note: declared protected here
+  106 |   using PoolEntry = SymbolStringPool::PoolMapEntry;
+      |         ^~~~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:46:43: error: ‘using llvm::orc::SymbolStringPtrBase::PoolEntryPtr = using llvm::orc::SymbolStringPtrBase::PoolEntry = using llvm::orc::SymbolStringPool::PoolMapEntry = class llvm::StringMapEntry<std::atomic<long unsigned int> >*’ is protected within this context
+   46 |     using PoolEntryPtr = SymbolStringPtr::PoolEntryPtr;
+      |                                           ^~~~~~~~~~~~
+/usr/lib/llvm-18/include/llvm/ExecutionEngine/Orc/SymbolStringPool.h:107:9: note: declared protected here
+  107 |   using PoolEntryPtr = PoolEntry *;
+      |         ^~~~~~~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp: In static member function ‘static llvm::orc::SymbolStringPtrBase::PoolEntry* llvm::orc::OrcV2CAPIHelper::moveFromSymbolStringPtr(llvm::orc::SymbolStringPtr)’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:52:29: error: ‘llvm::orc::SymbolStringPtrBase::PoolEntry* llvm::orc::SymbolStringPtrBase::S’ is protected within this context
+   52 |         std::swap(Result, S.S);
+      |                             ^
+/usr/lib/llvm-18/include/llvm/ExecutionEngine/Orc/SymbolStringPool.h:133:16: note: declared protected here
+  133 |   PoolEntryPtr S = nullptr;
+      |                ^
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp: In static member function ‘static llvm::orc::SymbolStringPtr llvm::orc::OrcV2CAPIHelper::moveToSymbolStringPtr(PoolEntryPtr)’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:60:11: error: ‘llvm::orc::SymbolStringPtrBase::PoolEntry* llvm::orc::SymbolStringPtrBase::S’ is protected within this context
+   60 |         S.S = P;
+      |           ^
+/usr/lib/llvm-18/include/llvm/ExecutionEngine/Orc/SymbolStringPool.h:133:16: note: declared protected here
+  133 |   PoolEntryPtr S = nullptr;
+      |                ^
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp: In static member function ‘static llvm::orc::SymbolStringPtr llvm::orc::OrcV2CAPIHelper::copyToSymbolStringPtr(PoolEntryPtr)’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:67:33: error: ‘llvm::orc::SymbolStringPtr::SymbolStringPtr(llvm::orc::SymbolStringPtrBase::PoolEntryPtr)’ is private within this context
+   67 |         return SymbolStringPtr(P);
+      |                                 ^
+/usr/lib/llvm-18/include/llvm/ExecutionEngine/Orc/SymbolStringPool.h:170:3: note: declared private here
+  170 |   SymbolStringPtr(PoolEntryPtr S) : SymbolStringPtrBase(S) { incRef(); }
+      |   ^~~~~~~~~~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp: In static member function ‘static llvm::orc::SymbolStringPtrBase::PoolEntry* llvm::orc::OrcV2CAPIHelper::getRawPoolEntryPtr(const llvm::orc::SymbolStringPtr&)’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:72:18: error: ‘llvm::orc::SymbolStringPtrBase::PoolEntry* llvm::orc::SymbolStringPtrBase::S’ is protected within this context
+   72 |         return S.S;
+      |                  ^
+/usr/lib/llvm-18/include/llvm/ExecutionEngine/Orc/SymbolStringPool.h:133:16: note: declared protected here
+  133 |   PoolEntryPtr S = nullptr;
+      |                ^
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp: In static member function ‘static void llvm::orc::OrcV2CAPIHelper::retainPoolEntry(PoolEntryPtr)’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:77:28: error: ‘llvm::orc::SymbolStringPtr::SymbolStringPtr(llvm::orc::SymbolStringPtrBase::PoolEntryPtr)’ is private within this context
+   77 |         SymbolStringPtr S(P);
+      |                            ^
+/usr/lib/llvm-18/include/llvm/ExecutionEngine/Orc/SymbolStringPool.h:170:3: note: declared private here
+  170 |   SymbolStringPtr(PoolEntryPtr S) : SymbolStringPtrBase(S) { incRef(); }
+      |   ^~~~~~~~~~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:78:11: error: ‘llvm::orc::SymbolStringPtrBase::PoolEntry* llvm::orc::SymbolStringPtrBase::S’ is protected within this context
+   78 |         S.S = nullptr;
+      |           ^
+/usr/lib/llvm-18/include/llvm/ExecutionEngine/Orc/SymbolStringPool.h:133:16: note: declared protected here
+  133 |   PoolEntryPtr S = nullptr;
+      |                ^
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp: In static member function ‘static void llvm::orc::OrcV2CAPIHelper::releasePoolEntry(PoolEntryPtr)’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:84:11: error: ‘llvm::orc::SymbolStringPtrBase::PoolEntry* llvm::orc::SymbolStringPtrBase::S’ is protected within this context
+   84 |         S.S = P;
+      |           ^
+/usr/lib/llvm-18/include/llvm/ExecutionEngine/Orc/SymbolStringPool.h:133:16: note: declared protected here
+  133 |   PoolEntryPtr S = nullptr;
+      |                ^
+[ 62%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_application.c.o
+[ 63%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_blocking_op.c.o
+[ 64%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_c_api.c.o
+[ 65%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_exec_env.c.o
+[ 67%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_memory.c.o
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_memory.c: In function ‘wasm_check_app_addr_and_convert’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_memory.c:607:1: warning: label ‘fail’ defined but not used [-Wunused-label]
+  607 | fail:
+      | ^~~~
+In file included from /root/MVVM/lib/wasm-micro-runtime/core/shared/utils/../platform/include/platform_common.h:13,
+                 from /root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_platform.h:9,
+                 from /root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_runtime_common.h:9,
+                 from /root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_memory.c:6:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_memory.c: In function ‘wasm_enlarge_memory_internal’:
+/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/linux/platform_internal.h:71:16: warning: ‘memory_data_new’ may be used uninitialized [-Wmaybe-uninitialized]
+   71 |         uint64 __gs_value = (uint64)(uintptr_t)base_addr;         \
+      |                ^~~~~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_memory.c:786:5: note: in expansion of macro ‘os_writegsbase’
+  786 |     os_writegsbase(memory_data_new);
+      |     ^~~~~~~~~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_memory.c:649:30: note: ‘memory_data_new’ was declared here
+  649 |     uint8 *memory_data_old, *memory_data_new, *heap_data_old;
+      |                              ^~~~~~~~~~~~~~~
+[ 68%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_native.c.o
+[ 69%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_runtime_common.c.o
+[ 70%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_shared_memory.c.o
+[ 71%] Building ASM object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/arch/invokeNative_em64.s.o
+[ 72%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/interpreter/wasm_interp_classic.c.o
+[ 73%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/interpreter/wasm_loader.c.o
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/interpreter/wasm_loader.c: In function ‘wasm_loader_prepare_bytecode’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/interpreter/wasm_loader.c:8314:22: warning: variable ‘is_mutable’ set but not used [-Wunused-but-set-variable]
+ 8314 |                 bool is_mutable = false;
+      |                      ^~~~~~~~~~
+gmake[2]: *** [CMakeFiles/aotclib.dir/build.make:317: CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp.o] Error 1
+[ 75%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/interpreter/wasm_runtime.c.o
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra.cpp: In function ‘char* aot_compress_aot_func_names(AOTCompContext*, uint32*)’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra.cpp:512:35: error: could not convert ‘NameStrs’ from ‘std::vector<std::__cxx11::basic_string<char> >’ to ‘llvm::ArrayRef<llvm::GlobalVariable*>’
+  512 |     if (collectPGOFuncNameStrings(NameStrs, true, Result)) {
+      |                                   ^~~~~~~~
+      |                                   |
+      |                                   std::vector<std::__cxx11::basic_string<char> >
+[ 76%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/aot/aot_intrinsic.c.o
+[ 77%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/aot/aot_loader.c.o
+[ 78%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/aot/aot_runtime.c.o
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/aot/aot_runtime.c: In function ‘aot_raise’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/aot/aot_runtime.c:2881:1: warning: control reaches end of non-void function [-Wreturn-type]
+ 2881 | }
+      | ^
+[ 79%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/aot/arch/aot_reloc_x86_64.c.o
+[ 80%] Linking C static library libvmlib.a
+[ 80%] Built target vmlib
+gmake[2]: *** [CMakeFiles/aotclib.dir/build.make:289: CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:257: CMakeFiles/aotclib.dir/all] Error 2
+gmake: *** [Makefile:136: all] Error 2

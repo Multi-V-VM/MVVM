@@ -1,0 +1,38 @@
+2026-09-30 18:57:15,612 - INFO - Image not found locally, attempting to pull...
+2026-09-30 18:57:20,230 - INFO - Creating container for astropy__astropy-7746...
+2026-09-30 18:57:20,520 - INFO - Container for astropy__astropy-7746 created: 1342eec64829ba642c400705c35d7ad6630d33c0489c4ab233201c92604c588d
+2026-09-30 18:57:20,790 - INFO - Container for astropy__astropy-7746 started: 1342eec64829ba642c400705c35d7ad6630d33c0489c4ab233201c92604c588d
+2026-09-30 18:57:20,790 - INFO - Intermediate patch for astropy__astropy-7746 written to logs/run_evaluation/mvvm-glm53-native-astropy__astropy-7746-20260930/glm-5.3/astropy__astropy-7746/patch.diff, now applying to container...
+2026-09-30 18:57:20,845 - INFO - Failed to apply patch to container: git apply --verbose
+2026-09-30 18:57:21,151 - INFO - Failed to apply patch to container: git apply --verbose --3way
+2026-09-30 18:57:21,296 - INFO - Failed to apply patch to container: git apply --verbose --reject
+2026-09-30 18:57:21,457 - INFO - Failed to apply patch to container: patch --batch --forward --fuzz=5 -p1 -i
+2026-09-30 18:57:21,482 - INFO - >>>>> Patch Apply Failed:
+patching file CHANGES.rst
+Hunk #1 succeeded at 452 with fuzz 5 (offset -1 lines).
+patching file astropy/wcs/tests/test_wcs.py
+Hunk #1 succeeded at 287 with fuzz 5.
+patching file astropy/wcs/wcs.py
+patch: **** malformed patch at line 66:          def _return_list_of_arrays(axes, origin):
+
+
+2026-09-30 18:57:21,483 - INFO - Traceback (most recent call last):
+  File "/root/MVVM/artifact/tools/swebench-venv/lib/python3.14/site-packages/swebench/harness/run_evaluation.py", line 333, in run_instance
+    raise EvaluationError(
+    ...<3 lines>...
+    )
+swebench.harness.utils.EvaluationError: Error in evaluation for astropy__astropy-7746: >>>>> Patch Apply Failed:
+patching file CHANGES.rst
+Hunk #1 succeeded at 452 with fuzz 5 (offset -1 lines).
+patching file astropy/wcs/tests/test_wcs.py
+Hunk #1 succeeded at 287 with fuzz 5.
+patching file astropy/wcs/wcs.py
+patch: **** malformed patch at line 66:          def _return_list_of_arrays(axes, origin):
+
+
+Check (logs/run_evaluation/mvvm-glm53-native-astropy__astropy-7746-20260930/glm-5.3/astropy__astropy-7746/run_instance.log) for more information.
+
+2026-09-30 18:57:21,483 - INFO - Attempting to stop container sweb.eval.astropy__astropy-7746.mvvm-glm53-native-astropy__astropy-7746-20260930...
+2026-09-30 18:57:37,264 - INFO - Container sweb.eval.astropy__astropy-7746.mvvm-glm53-native-astropy__astropy-7746-20260930 stopped successfully.
+2026-09-30 18:57:37,264 - INFO - Attempting to remove container sweb.eval.astropy__astropy-7746.mvvm-glm53-native-astropy__astropy-7746-20260930...
+2026-09-30 18:57:37,425 - INFO - Container sweb.eval.astropy__astropy-7746.mvvm-glm53-native-astropy__astropy-7746-20260930 removed successfully.

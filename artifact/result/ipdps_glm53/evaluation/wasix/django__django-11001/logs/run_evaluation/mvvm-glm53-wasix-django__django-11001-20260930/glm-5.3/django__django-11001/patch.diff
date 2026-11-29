@@ -1,0 +1,57 @@
+diff --git a/django/db/models/sql/compiler.py b/django/db/models/sql/compiler.py
+--- a/django/db/models/sql/compiler.py
++++ b/django/db/models/sql/compiler.py
+@@ -32,7 +32,10 @@ class SQLCompiler:
+         self.select = None
+         self.annotation_col_map = None
+         self.klass_info = None
+-        self.ordering_parts = re.compile(r'(.*)\s(ASC|DESC)(.*)')
++        # re.DOTALL is needed to match multiline SQL expressions, e.g.
++        # RawSQL() passed to order_by(), so that only real duplicates are
++        # eliminated.
++        self.ordering_parts = re.compile(r'(.*)\s(ASC|DESC)(.*)', re.DOTALL)
+         self._meta_ordering = None
+ 
+     def setup_query(self):
+diff --git a/tests/ordering/tests.py b/tests/ordering/tests.py
+--- a/tests/ordering/tests.py
++++ b/tests/ordering/tests.py
+@@ -1,6 +1,7 @@
+ from datetime import datetime
+ from operator import attrgetter
+ 
+ from django.db.models import Count, DateTimeField, F, Max, OuterRef, Subquery
++from django.db.models.expressions import RawSQL
+ from django.db.models.functions import Upper
+ from django.test import TestCase
+ from django.utils.deprecation import RemovedInDjango31Warning
+@@ -411,3 +412,23 @@ class OrderingTests(TestCase):
+         with self.assertRaisesMessage(RemovedInDjango31Warning, msg):
+             list(Article.objects.values('author').annotate(Count('headline')))
++
++    def test_order_by_multiline_raw_sql(self):
++        """
++        Ordering by multiline RawSQL expressions that share the same last
++        line isn't detected as duplicate ordering (#29825).
++        """
++        qs = Article.objects.order_by(
++            RawSQL('''
++                case when headline in ('Article 3', 'Article 4')
++                     then 2 else 1 end''', []).desc(),
++            RawSQL('''
++                case when headline in ('Article 3', 'Article 4')
++                     then (pub_date)
++                     else null end''', []).asc(),
++            RawSQL('''
++                case when headline not in ('Article 3', 'Article 4')
++                     then (pub_date)
++                     else null end''', []).asc(),
++        )
++        sql = str(qs.query)
++        fragment = sql[sql.find('ORDER BY'):]
++        self.assertEqual(fragment.count('case when headline'), 3)
++        self.assertQuerysetEqual(
++            qs,
++            ['Article 3', 'Article 4', 'Article 1', 'Article 2'],
++            attrgetter('headline'),
++        )

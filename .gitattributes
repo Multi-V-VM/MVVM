@@ -1,0 +1,4 @@
+# IPDPS result inputs and outputs larger than GitHub's 100 MB file limit
+artifact/result/amd_segue_20260930/inputs/stories110M.bin filter=lfs diff=lfs merge=lfs -text
+artifact/result/ipdps_node_wasix/node.wasm filter=lfs diff=lfs merge=lfs -text
+artifact/result/ipdps_node_wasix/cache/compiled/cranelift-opts-rkyv-v24/*.bin filter=lfs diff=lfs merge=lfs -text

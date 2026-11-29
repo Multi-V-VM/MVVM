@@ -1,0 +1,30 @@
+2026-09-30 18:42:23,409 - INFO - Image not found locally, attempting to pull...
+2026-09-30 18:42:30,241 - INFO - Creating container for astropy__astropy-14365...
+2026-09-30 18:42:30,682 - INFO - Container for astropy__astropy-14365 created: ed5e773358a7aab9d96cd16655e3316c145c102d543a2839021f4bc7349a67e2
+2026-09-30 18:42:31,063 - INFO - Container for astropy__astropy-14365 started: ed5e773358a7aab9d96cd16655e3316c145c102d543a2839021f4bc7349a67e2
+2026-09-30 18:42:31,063 - INFO - Intermediate patch for astropy__astropy-14365 written to logs/run_evaluation/mvvm-glm53-native-astropy__astropy-14365-20260930/glm-5.3/astropy__astropy-14365/patch.diff, now applying to container...
+2026-09-30 18:42:31,120 - INFO - Failed to apply patch to container: git apply --verbose
+2026-09-30 18:42:31,412 - INFO - Failed to apply patch to container: git apply --verbose --3way
+2026-09-30 18:42:31,632 - INFO - Failed to apply patch to container: git apply --verbose --reject
+2026-09-30 18:42:31,846 - INFO - Failed to apply patch to container: patch --batch --forward --fuzz=5 -p1 -i
+2026-09-30 18:42:31,876 - INFO - >>>>> Patch Apply Failed:
+patching file CHANGES.rst
+patch: **** malformed patch at line 20:  =========================
+
+
+2026-09-30 18:42:31,877 - INFO - Traceback (most recent call last):
+  File "/root/MVVM/artifact/tools/swebench-venv/lib/python3.14/site-packages/swebench/harness/run_evaluation.py", line 333, in run_instance
+    raise EvaluationError(
+    ...<3 lines>...
+    )
+swebench.harness.utils.EvaluationError: Error in evaluation for astropy__astropy-14365: >>>>> Patch Apply Failed:
+patching file CHANGES.rst
+patch: **** malformed patch at line 20:  =========================
+
+
+Check (logs/run_evaluation/mvvm-glm53-native-astropy__astropy-14365-20260930/glm-5.3/astropy__astropy-14365/run_instance.log) for more information.
+
+2026-09-30 18:42:31,877 - INFO - Attempting to stop container sweb.eval.astropy__astropy-14365.mvvm-glm53-native-astropy__astropy-14365-20260930...
+2026-09-30 18:42:47,732 - INFO - Container sweb.eval.astropy__astropy-14365.mvvm-glm53-native-astropy__astropy-14365-20260930 stopped successfully.
+2026-09-30 18:42:47,732 - INFO - Attempting to remove container sweb.eval.astropy__astropy-14365.mvvm-glm53-native-astropy__astropy-14365-20260930...
+2026-09-30 18:42:48,006 - INFO - Container sweb.eval.astropy__astropy-14365.mvvm-glm53-native-astropy__astropy-14365-20260930 removed successfully.

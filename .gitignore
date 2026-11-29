@@ -39,3 +39,7 @@ build_test
 target
 *.tflite
 build-cxl
+# IPDPS artifact build trees and downloaded toolchains
+/build-ipdps-*/
+/artifact/tools/
+/checkpoint.log

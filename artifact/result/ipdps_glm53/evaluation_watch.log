@@ -1,0 +1,21 @@
+{"runtime": "native", "instance_id": "astropy__astropy-12907", "status": "evaluation_error", "resolved": null}
+{"runtime": "wasix", "instance_id": "astropy__astropy-12907", "status": "no_prediction", "resolved": null}
+{"runtime": "native", "instance_id": "astropy__astropy-14182", "status": "no_prediction", "resolved": null}
+{"runtime": "native", "instance_id": "astropy__astropy-14365", "status": "evaluation_error", "resolved": null}
+{"runtime": "wasix", "instance_id": "astropy__astropy-14182", "status": "no_prediction", "resolved": null}
+{"runtime": "wasix", "instance_id": "astropy__astropy-14365", "status": "evaluation_error", "resolved": null}
+{"runtime": "native", "instance_id": "astropy__astropy-14995", "status": "no_prediction", "resolved": null}
+{"runtime": "wasix", "instance_id": "astropy__astropy-14995", "status": "evaluation_error", "resolved": null}
+{"runtime": "native", "instance_id": "astropy__astropy-6938", "status": "evaluation_error", "resolved": null}
+{"runtime": "wasix", "instance_id": "astropy__astropy-6938", "status": "evaluation_error", "resolved": null}
+{"runtime": "native", "instance_id": "astropy__astropy-7746", "status": "evaluation_error", "resolved": null}
+{"runtime": "native", "instance_id": "django__django-10914", "status": "evaluation_error", "resolved": null}
+{"runtime": "wasix", "instance_id": "astropy__astropy-7746", "status": "no_prediction", "resolved": null}
+{"runtime": "native", "instance_id": "django__django-10924", "status": "no_prediction", "resolved": null}
+{"runtime": "wasix", "instance_id": "django__django-10914", "status": "evaluation_error", "resolved": null}
+{"runtime": "native", "instance_id": "django__django-11001", "status": "no_prediction", "resolved": null}
+{"runtime": "native", "instance_id": "django__django-11019", "status": "no_prediction", "resolved": null}
+{"runtime": "wasix", "instance_id": "django__django-10924", "status": "no_prediction", "resolved": null}
+{"runtime": "wasix", "instance_id": "django__django-11001", "status": "evaluation_error", "resolved": null}
+{"runtime": "wasix", "instance_id": "django__django-11019", "status": "no_prediction", "resolved": null}
+Graded/recorded 20 attempts.

@@ -1,0 +1,7 @@
+{
+  "runtime": "wasix",
+  "instance_id": "astropy__astropy-7746",
+  "prediction_written": false,
+  "official_evaluation": false,
+  "status": "no_prediction"
+}

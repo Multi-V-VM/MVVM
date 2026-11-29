@@ -1,0 +1,47 @@
+
+
+ NAS Parallel Benchmarks 3.0 structured OpenMP C version - CG Benchmark
+ Size:       7000
+ Iterations:    15
+   iteration           ||r||                 zeta
+        1       1.75577866390786e-13 1.1999700372738e+01
+        2       2.28102998490821e-15 1.0345727566406e+01
+        3       2.29929812980076e-15 1.0361788013796e+01
+        4       2.25904223969286e-15 1.0362541628497e+01
+        5       2.19140434130482e-15 1.0362590585447e+01
+        6       2.26076623307409e-15 1.0362594646709e+01
+        7       2.15949942350393e-15 1.0362595039834e+01
+        8       2.16821905164632e-15 1.0362595081727e+01
+        9       2.19136957083965e-15 1.0362595086482e+01
+       10       2.13623428602257e-15 1.0362595087045e+01
+       11       2.15793560723343e-15 1.0362595087114e+01
+       12       2.07329747104467e-15 1.0362595087123e+01
+       13       2.08607003590876e-15 1.0362595087124e+01
+       14       2.05659826489763e-15 1.0362595087124e+01
+       15       2.04564683596005e-15 1.0362595087124e+01
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ Zeta is      1.036259508712e+01
+ Error is     8.881784197001e-15
+
+
+ CG Benchmark Completed
+ Class           =                        W
+ Size            =                     7000
+ Iterations      =                       15
+ Threads         =                        1
+ Time in seconds =                     0.11
+ Mop/s total     =                  3912.40
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =           3.0 structured
+ Compile date    =              30 Sep 2026
+
+ Compile options:
+    CC           = cc
+    CLINK        = cc
+    C_LIB        = (none)
+    C_INC        = -I../common
+    CFLAGS       = -O3 
+    CLINKFLAGS   = (none)
+    RAND         = randdp

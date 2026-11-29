@@ -1,0 +1,131 @@
+[  3%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_clock.c.o
+[  3%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/linux/platform_init.c.o
+[  3%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_blocking_op.c.o
+[  4%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/linux/platform_init.c.o
+[  5%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_blocking_op.c.o
+[  6%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_clock.c.o
+[  7%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_file.c.o
+[  8%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_file.c.o
+[  9%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_malloc.c.o
+[ 10%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_memmap.c.o
+[ 11%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_sleep.c.o
+[ 12%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_socket.c.o
+[ 13%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_malloc.c.o
+[ 14%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_memmap.c.o
+[ 15%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_sleep.c.o
+[ 16%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_socket.c.o
+[ 17%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_thread.c.o
+[ 18%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_time.c.o
+[ 19%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/libc-util/libc_errno.c.o
+[ 20%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_thread.c.o
+[ 21%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/posix/posix_time.c.o
+[ 22%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/platform/common/libc-util/libc_errno.c.o
+[ 23%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/mem-alloc/ems/ems_alloc.c.o
+[ 24%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/mem-alloc/ems/ems_hmu.c.o
+[ 25%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/mem-alloc/ems/ems_alloc.c.o
+[ 25%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/mem-alloc/ems/ems_kfc.c.o
+[ 26%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/mem-alloc/mem_alloc.c.o
+[ 27%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_assert.c.o
+[ 28%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_bitmap.c.o
+[ 29%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_common.c.o
+[ 30%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/mem-alloc/ems/ems_hmu.c.o
+[ 31%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/mem-alloc/ems/ems_kfc.c.o
+[ 32%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_hashmap.c.o
+[ 33%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/mem-alloc/mem_alloc.c.o
+[ 34%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_list.c.o
+[ 34%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_assert.c.o
+[ 35%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_bitmap.c.o
+[ 36%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_common.c.o
+[ 37%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_log.c.o
+[ 38%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_hashmap.c.o
+[ 39%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_list.c.o
+[ 40%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_queue.c.o
+[ 41%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_log.c.o
+[ 42%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_queue.c.o
+[ 43%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_vector.c.o
+[ 45%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/bh_vector.c.o
+[ 45%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/runtime_timer.c.o
+[ 46%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-builtin/libc_builtin_wrapper.c.o
+[ 47%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-wasi/libc_wasi_wrapper.c.o
+[ 48%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/runtime_timer.c.o
+[ 49%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-wasi/sandboxed-system-primitives/src/blocking_op.c.o
+[ 50%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-wasi/sandboxed-system-primitives/src/posix.c.o
+[ 51%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-builtin/libc_builtin_wrapper.c.o
+[ 52%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-wasi/sandboxed-system-primitives/src/random.c.o
+[ 53%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-wasi/sandboxed-system-primitives/src/str.c.o
+[ 54%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_application.c.o
+[ 55%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_blocking_op.c.o
+[ 56%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-wasi/libc_wasi_wrapper.c.o
+[ 57%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_c_api.c.o
+[ 58%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-wasi/sandboxed-system-primitives/src/blocking_op.c.o
+[ 59%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-wasi/sandboxed-system-primitives/src/posix.c.o
+[ 59%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_exec_env.c.o
+[ 60%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_memory.c.o
+[ 61%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_native.c.o
+[ 62%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_runtime_common.c.o
+[ 63%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_shared_memory.c.o
+[ 64%] Building ASM object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/arch/invokeNative_em64_simd.s.o
+[ 65%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/interpreter/wasm_interp_classic.c.o
+[ 66%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/interpreter/wasm_loader.c.o
+[ 67%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-wasi/sandboxed-system-primitives/src/random.c.o
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/interpreter/wasm_loader.c: In function ‘wasm_loader_prepare_bytecode’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/interpreter/wasm_loader.c:8314:22: warning: variable ‘is_mutable’ set but not used [-Wunused-but-set-variable]
+ 8314 |                 bool is_mutable = false;
+      |                      ^~~~~~~~~~
+[ 68%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/libc-wasi/sandboxed-system-primitives/src/str.c.o
+[ 69%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/interpreter/wasm_runtime.c.o
+[ 70%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_application.c.o
+[ 70%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_blocking_op.c.o
+[ 71%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_c_api.c.o
+[ 72%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/aot/aot_intrinsic.c.o
+[ 73%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/aot/aot_loader.c.o
+[ 74%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/aot/aot_runtime.c.o
+[ 75%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/aot/arch/aot_reloc_x86_64.c.o
+[ 76%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/lib-wasi-threads/lib_wasi_threads_wrapper.c.o
+[ 77%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/lib-wasi-threads/tid_allocator.c.o
+[ 78%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/lib-pthread/lib_pthread_wrapper.c.o
+[ 79%] Building C object CMakeFiles/vmlib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/thread-mgr/thread_manager.c.o
+[ 80%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_exec_env.c.o
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/lib-pthread/lib_pthread_wrapper.c: In function ‘pthread_create_wrapper’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/lib-pthread/lib_pthread_wrapper.c:568:12: warning: variable ‘stack_size’ set but not used [-Wunused-but-set-variable]
+  568 |     uint32 stack_size = 8192;
+      |            ^~~~~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/lib-pthread/lib_pthread_wrapper.c:562:19: warning: unused variable ‘module’ [-Wunused-variable]
+  562 |     wasm_module_t module = get_module(exec_env);
+      |                   ^~~~~~
+[ 81%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_memory.c.o
+[ 82%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_native.c.o
+[ 83%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_runtime_common.c.o
+[ 84%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/wasm_shared_memory.c.o
+[ 85%] Linking C static library libvmlib.a
+[ 86%] Building ASM object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/common/arch/invokeNative_em64_simd.s.o
+[ 87%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/interpreter/wasm_interp_classic.c.o
+[ 88%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/interpreter/wasm_loader.c.o
+[ 88%] Built target vmlib
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/interpreter/wasm_loader.c: In function ‘wasm_loader_prepare_bytecode’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/interpreter/wasm_loader.c:8314:22: warning: variable ‘is_mutable’ set but not used [-Wunused-but-set-variable]
+ 8314 |                 bool is_mutable = false;
+      |                      ^~~~~~~~~~
+[ 89%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/interpreter/wasm_runtime.c.o
+[ 90%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/aot/aot_intrinsic.c.o
+[ 91%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/aot/aot_loader.c.o
+[ 92%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/aot/aot_runtime.c.o
+[ 93%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/aot/arch/aot_reloc_x86_64.c.o
+[ 94%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/lib-wasi-threads/lib_wasi_threads_wrapper.c.o
+[ 95%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/lib-wasi-threads/tid_allocator.c.o
+[ 96%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/lib-pthread/lib_pthread_wrapper.c.o
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/lib-pthread/lib_pthread_wrapper.c: In function ‘pthread_create_wrapper’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/lib-pthread/lib_pthread_wrapper.c:568:12: warning: variable ‘stack_size’ set but not used [-Wunused-but-set-variable]
+  568 |     uint32 stack_size = 8192;
+      |            ^~~~~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/lib-pthread/lib_pthread_wrapper.c:562:19: warning: unused variable ‘module’ [-Wunused-variable]
+  562 |     wasm_module_t module = get_module(exec_env);
+      |                   ^~~~~~
+[ 96%] Building C object CMakeFiles/libiwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/libraries/thread-mgr/thread_manager.c.o
+[ 96%] Building C object CMakeFiles/iwasm.dir/main.c.o
+[ 97%] Building C object CMakeFiles/iwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/uncommon/bh_getopt.c.o
+[ 98%] Building C object CMakeFiles/iwasm.dir/root/MVVM/lib/wasm-micro-runtime/core/shared/utils/uncommon/bh_read_file.c.o
+[ 99%] Linking C executable iwasm
+[100%] Linking C shared library libiwasm.so
+[100%] Built target iwasm
+[100%] Built target libiwasm

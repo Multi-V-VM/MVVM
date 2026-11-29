@@ -1,0 +1,299 @@
+{
+  "seed": 20260930,
+  "blocks": 8,
+  "cycles": 5,
+  "configs": [
+    {
+      "family": "reuse",
+      "mib": 16,
+      "node": 0,
+      "mode": "view",
+      "touch": 100,
+      "passes": 0
+    },
+    {
+      "family": "reuse",
+      "mib": 16,
+      "node": 0,
+      "mode": "copy",
+      "touch": 100,
+      "passes": 0
+    },
+    {
+      "family": "reuse",
+      "mib": 16,
+      "node": 0,
+      "mode": "precopy",
+      "touch": 100,
+      "passes": 0
+    },
+    {
+      "family": "reuse",
+      "mib": 16,
+      "node": 1,
+      "mode": "view",
+      "touch": 100,
+      "passes": 0
+    },
+    {
+      "family": "reuse",
+      "mib": 16,
+      "node": 1,
+      "mode": "copy",
+      "touch": 100,
+      "passes": 0
+    },
+    {
+      "family": "reuse",
+      "mib": 16,
+      "node": 1,
+      "mode": "precopy",
+      "touch": 100,
+      "passes": 0
+    },
+    {
+      "family": "reuse",
+      "mib": 64,
+      "node": 0,
+      "mode": "view",
+      "touch": 100,
+      "passes": 0
+    },
+    {
+      "family": "reuse",
+      "mib": 64,
+      "node": 0,
+      "mode": "copy",
+      "touch": 100,
+      "passes": 0
+    },
+    {
+      "family": "reuse",
+      "mib": 64,
+      "node": 0,
+      "mode": "precopy",
+      "touch": 100,
+      "passes": 0
+    },
+    {
+      "family": "reuse",
+      "mib": 64,
+      "node": 1,
+      "mode": "view",
+      "touch": 100,
+      "passes": 0
+    },
+    {
+      "family": "reuse",
+      "mib": 64,
+      "node": 1,
+      "mode": "copy",
+      "touch": 100,
+      "passes": 0
+    },
+    {
+      "family": "reuse",
+      "mib": 64,
+      "node": 1,
+      "mode": "precopy",
+      "touch": 100,
+      "passes": 0
+    },
+    {
+      "family": "reuse",
+      "mib": 256,
+      "node": 0,
+      "mode": "view",
+      "touch": 100,
+      "passes": 0
+    },
+    {
+      "family": "reuse",
+      "mib": 256,
+      "node": 0,
+      "mode": "copy",
+      "touch": 100,
+      "passes": 0
+    },
+    {
+      "family": "reuse",
+      "mib": 256,
+      "node": 0,
+      "mode": "precopy",
+      "touch": 100,
+      "passes": 0
+    },
+    {
+      "family": "reuse",
+      "mib": 256,
+      "node": 1,
+      "mode": "view",
+      "touch": 100,
+      "passes": 0
+    },
+    {
+      "family": "reuse",
+      "mib": 256,
+      "node": 1,
+      "mode": "copy",
+      "touch": 100,
+      "passes": 0
+    },
+    {
+      "family": "reuse",
+      "mib": 256,
+      "node": 1,
+      "mode": "precopy",
+      "touch": 100,
+      "passes": 0
+    },
+    {
+      "family": "touch",
+      "mib": 256,
+      "node": 1,
+      "mode": "view",
+      "touch": 0,
+      "passes": 0
+    },
+    {
+      "family": "touch",
+      "mib": 256,
+      "node": 1,
+      "mode": "precopy",
+      "touch": 0,
+      "passes": 0
+    },
+    {
+      "family": "touch",
+      "mib": 256,
+      "node": 1,
+      "mode": "view",
+      "touch": 1,
+      "passes": 0
+    },
+    {
+      "family": "touch",
+      "mib": 256,
+      "node": 1,
+      "mode": "precopy",
+      "touch": 1,
+      "passes": 0
+    },
+    {
+      "family": "touch",
+      "mib": 256,
+      "node": 1,
+      "mode": "view",
+      "touch": 10,
+      "passes": 0
+    },
+    {
+      "family": "touch",
+      "mib": 256,
+      "node": 1,
+      "mode": "precopy",
+      "touch": 10,
+      "passes": 0
+    },
+    {
+      "family": "kernel",
+      "mib": 64,
+      "node": 0,
+      "mode": "view",
+      "touch": 0,
+      "passes": 1
+    },
+    {
+      "family": "kernel",
+      "mib": 64,
+      "node": 0,
+      "mode": "precopy",
+      "touch": 0,
+      "passes": 1
+    },
+    {
+      "family": "kernel",
+      "mib": 64,
+      "node": 1,
+      "mode": "view",
+      "touch": 0,
+      "passes": 1
+    },
+    {
+      "family": "kernel",
+      "mib": 64,
+      "node": 1,
+      "mode": "precopy",
+      "touch": 0,
+      "passes": 1
+    },
+    {
+      "family": "kernel",
+      "mib": 64,
+      "node": 0,
+      "mode": "view",
+      "touch": 0,
+      "passes": 4
+    },
+    {
+      "family": "kernel",
+      "mib": 64,
+      "node": 0,
+      "mode": "precopy",
+      "touch": 0,
+      "passes": 4
+    },
+    {
+      "family": "kernel",
+      "mib": 64,
+      "node": 1,
+      "mode": "view",
+      "touch": 0,
+      "passes": 4
+    },
+    {
+      "family": "kernel",
+      "mib": 64,
+      "node": 1,
+      "mode": "precopy",
+      "touch": 0,
+      "passes": 4
+    },
+    {
+      "family": "kernel",
+      "mib": 64,
+      "node": 0,
+      "mode": "view",
+      "touch": 0,
+      "passes": 16
+    },
+    {
+      "family": "kernel",
+      "mib": 64,
+      "node": 0,
+      "mode": "precopy",
+      "touch": 0,
+      "passes": 16
+    },
+    {
+      "family": "kernel",
+      "mib": 64,
+      "node": 1,
+      "mode": "view",
+      "touch": 0,
+      "passes": 16
+    },
+    {
+      "family": "kernel",
+      "mib": 64,
+      "node": 1,
+      "mode": "precopy",
+      "touch": 0,
+      "passes": 16
+    }
+  ],
+  "clock": "steady_clock",
+  "unit": "fresh process-pair median",
+  "binary_sha256": "053a36f75847375e53543fdac6fda0dda0dab65845ab534173c4633ac8572082",
+  "source_sha256": "b7e97c96a8b28839b46eafcfb048f1afad7283650b5f9d9d07fa6fa8fb76021b"
+}

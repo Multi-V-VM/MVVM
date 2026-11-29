@@ -1,0 +1,9 @@
+{"instance_id": "astropy__astropy-12907", "returncode": 1, "wall_ms": 63969.83622200787, "prediction_written": false}
+{
+  "provider": "zhipu",
+  "model": "glm-5.3",
+  "status": "inference_attempts_complete_ungraded",
+  "selected": [
+    "astropy__astropy-12907"
+  ]
+}

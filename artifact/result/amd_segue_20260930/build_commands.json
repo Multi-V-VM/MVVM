@@ -1,0 +1,562 @@
+[
+  {
+    "name": "linpack_native_build",
+    "command": [
+      "/usr/bin/clang-18",
+      "-O3",
+      "-ffp-contract=off",
+      "-Wno-unknown-pragmas",
+      "-Wno-implicit-int",
+      "-march=native",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/linpack/linpack.c",
+      "-lm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/linpack.native"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "linpack_wasm_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wasi-sdk-24.0-x86_64-linux/bin/clang",
+      "-O3",
+      "-ffp-contract=off",
+      "-Wno-unknown-pragmas",
+      "-Wno-implicit-int",
+      "-msimd128",
+      "-Wl,-z,stack-size=8388608",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/linpack/linpack.c",
+      "-D_WASI_EMULATED_PROCESS_CLOCKS",
+      "-lwasi-emulated-process-clocks",
+      "-lm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/linpack.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "linpack_plain_aot_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/linpack.plain.aot",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/linpack.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "linpack_segue_aot_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "--enable-segue",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/linpack.segue.aot",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/linpack.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "llama_native_build",
+    "command": [
+      "/usr/bin/clang-18",
+      "-O3",
+      "-ffp-contract=off",
+      "-Wno-unknown-pragmas",
+      "-Wno-implicit-int",
+      "-march=native",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/llama/run.c",
+      "-lm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/llama.native"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "llama_wasm_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wasi-sdk-24.0-x86_64-linux/bin/clang",
+      "-O3",
+      "-ffp-contract=off",
+      "-Wno-unknown-pragmas",
+      "-Wno-implicit-int",
+      "-msimd128",
+      "-Wl,-z,stack-size=8388608",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/llama/run.c",
+      "-D_WASI_EMULATED_MMAN",
+      "-lwasi-emulated-mman",
+      "-lm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/llama.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "llama_plain_aot_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/llama.plain.aot",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/llama.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "llama_segue_aot_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "--enable-segue",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/llama.segue.aot",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/llama.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "bt_native_build",
+    "command": [
+      "/usr/bin/clang-18",
+      "-O3",
+      "-ffp-contract=off",
+      "-Wno-unknown-pragmas",
+      "-Wno-implicit-int",
+      "-I/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common",
+      "-march=native",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/BT/bt.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_print_results.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_randdp.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_timers.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/wtime.c",
+      "-lm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/bt.native"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "bt_wasm_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wasi-sdk-24.0-x86_64-linux/bin/clang",
+      "-O3",
+      "-ffp-contract=off",
+      "-Wno-unknown-pragmas",
+      "-Wno-implicit-int",
+      "-I/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common",
+      "-msimd128",
+      "-Wl,-z,stack-size=8388608",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/BT/bt.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_print_results.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_randdp.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_timers.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/wtime.c",
+      "-lm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/bt.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "bt_plain_aot_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/bt.plain.aot",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/bt.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "bt_segue_aot_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "--enable-segue",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/bt.segue.aot",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/bt.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "cg_native_build",
+    "command": [
+      "/usr/bin/clang-18",
+      "-O3",
+      "-ffp-contract=off",
+      "-Wno-unknown-pragmas",
+      "-Wno-implicit-int",
+      "-I/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common",
+      "-march=native",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/CG/cg.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_print_results.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_randdp.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_timers.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/wtime.c",
+      "-lm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/cg.native"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "cg_wasm_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wasi-sdk-24.0-x86_64-linux/bin/clang",
+      "-O3",
+      "-ffp-contract=off",
+      "-Wno-unknown-pragmas",
+      "-Wno-implicit-int",
+      "-I/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common",
+      "-msimd128",
+      "-Wl,-z,stack-size=8388608",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/CG/cg.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_print_results.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_randdp.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_timers.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/wtime.c",
+      "-lm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/cg.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "cg_plain_aot_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/cg.plain.aot",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/cg.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "cg_segue_aot_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "--enable-segue",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/cg.segue.aot",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/cg.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "ft_native_build",
+    "command": [
+      "/usr/bin/clang-18",
+      "-O3",
+      "-ffp-contract=off",
+      "-Wno-unknown-pragmas",
+      "-Wno-implicit-int",
+      "-I/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common",
+      "-march=native",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/FT/ft.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_print_results.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_randdp.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_timers.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/wtime.c",
+      "-lm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/ft.native"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "ft_wasm_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wasi-sdk-24.0-x86_64-linux/bin/clang",
+      "-O3",
+      "-ffp-contract=off",
+      "-Wno-unknown-pragmas",
+      "-Wno-implicit-int",
+      "-I/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common",
+      "-msimd128",
+      "-Wl,-z,stack-size=8388608",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/FT/ft.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_print_results.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_randdp.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_timers.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/wtime.c",
+      "-lm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/ft.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "ft_plain_aot_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/ft.plain.aot",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/ft.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "ft_segue_aot_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "--enable-segue",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/ft.segue.aot",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/ft.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "lu_native_build",
+    "command": [
+      "/usr/bin/clang-18",
+      "-O3",
+      "-ffp-contract=off",
+      "-Wno-unknown-pragmas",
+      "-Wno-implicit-int",
+      "-I/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common",
+      "-march=native",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/LU/lu.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_print_results.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_randdp.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_timers.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/wtime.c",
+      "-lm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/lu.native"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "lu_wasm_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wasi-sdk-24.0-x86_64-linux/bin/clang",
+      "-O3",
+      "-ffp-contract=off",
+      "-Wno-unknown-pragmas",
+      "-Wno-implicit-int",
+      "-I/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common",
+      "-msimd128",
+      "-Wl,-z,stack-size=8388608",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/LU/lu.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_print_results.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_randdp.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_timers.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/wtime.c",
+      "-lm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/lu.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "lu_plain_aot_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/lu.plain.aot",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/lu.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "lu_segue_aot_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "--enable-segue",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/lu.segue.aot",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/lu.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "mg_native_build",
+    "command": [
+      "/usr/bin/clang-18",
+      "-O3",
+      "-ffp-contract=off",
+      "-Wno-unknown-pragmas",
+      "-Wno-implicit-int",
+      "-I/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common",
+      "-march=native",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/MG/mg.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_print_results.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_randdp.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_timers.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/wtime.c",
+      "-lm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/mg.native"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "mg_wasm_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wasi-sdk-24.0-x86_64-linux/bin/clang",
+      "-O3",
+      "-ffp-contract=off",
+      "-Wno-unknown-pragmas",
+      "-Wno-implicit-int",
+      "-I/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common",
+      "-msimd128",
+      "-Wl,-z,stack-size=8388608",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/MG/mg.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_print_results.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_randdp.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_timers.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/wtime.c",
+      "-lm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/mg.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "mg_plain_aot_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/mg.plain.aot",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/mg.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "mg_segue_aot_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "--enable-segue",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/mg.segue.aot",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/mg.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "sp_native_build",
+    "command": [
+      "/usr/bin/clang-18",
+      "-O3",
+      "-ffp-contract=off",
+      "-Wno-unknown-pragmas",
+      "-Wno-implicit-int",
+      "-I/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common",
+      "-march=native",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/SP/sp.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_print_results.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_randdp.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_timers.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/wtime.c",
+      "-lm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/sp.native"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "sp_wasm_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wasi-sdk-24.0-x86_64-linux/bin/clang",
+      "-O3",
+      "-ffp-contract=off",
+      "-Wno-unknown-pragmas",
+      "-Wno-implicit-int",
+      "-I/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common",
+      "-msimd128",
+      "-Wl,-z,stack-size=8388608",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/SP/sp.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_print_results.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_randdp.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/c_timers.c",
+      "/root/MVVM/artifact/result/amd_segue_20260930/source/nas/common/wtime.c",
+      "-lm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/sp.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "sp_plain_aot_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/sp.plain.aot",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/sp.wasm"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "sp_segue_aot_build",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "--enable-segue",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/sp.segue.aot",
+      "/root/MVVM/artifact/result/amd_segue_20260930/bin/sp.wasm"
+    ],
+    "returncode": 0
+  }
+]

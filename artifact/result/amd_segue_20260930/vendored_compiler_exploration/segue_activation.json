@@ -1,0 +1,57 @@
+{
+  "linpack.plain": {
+    "gs_instruction_count": 0,
+    "examples": [],
+    "object_sha256": "dd32648ea3a5f89a1915d636849817f8cc102a785732b1ab5fd0aae1554d942e"
+  },
+  "linpack.segue": {
+    "gs_instruction_count": 1589,
+    "examples": [
+      "      a4:\t65 83 38 00          \tcmpl   $0x0,%gs:(%rax)",
+      "      ae:\t65 c7 00 01 00 00 00 \tmovl   $0x1,%gs:(%rax)",
+      "     1e2:\t65 0f be 09          \tmovsbl %gs:(%rcx),%ecx",
+      "     218:\t65 0f be 09          \tmovsbl %gs:(%rcx),%ecx",
+      "     249:\t65 0f be 09          \tmovsbl %gs:(%rcx),%ecx"
+    ],
+    "object_sha256": "873ebe57ca0134fc2a5ee6531c653799094b0c9996c0dc99fc290b9811f168a5"
+  },
+  "llama.plain": {
+    "gs_instruction_count": 0,
+    "examples": [],
+    "object_sha256": "7c0f1b49e8d9a07d7145959da0784fa125b629881d7bef2a707a1bbcfe8f68ad"
+  },
+  "llama.segue": {
+    "gs_instruction_count": 4405,
+    "examples": [
+      "      43:\t65 83 38 00          \tcmpl   $0x0,%gs:(%rax)",
+      "      58:\t65 c7 00 01 00 00 00 \tmovl   $0x1,%gs:(%rax)",
+      "      91:\t65 41 8b 5d 00       \tmov    %gs:0x0(%r13),%ebx",
+      "      c8:\t65 41 8b 55 0c       \tmov    %gs:0xc(%r13),%edx",
+      "      cd:\t65 41 8b 4d 10       \tmov    %gs:0x10(%r13),%ecx"
+    ],
+    "object_sha256": "4c34bffa4f3ae96562ca539bd1b83cea4f16e3da326caa3d4ef287fa8ac1e4bb"
+  },
+  "bt.plain": {
+    "gs_instruction_count": 0,
+    "examples": [],
+    "object_sha256": "88e93cf2765e46504a4d6f9de39d222b464ee1bc15d645d3f7a87acb914a0fcf"
+  },
+  "bt.segue": {
+    "gs_instruction_count": 42166,
+    "examples": [
+      "      43:\t65 83 38 00          \tcmpl   $0x0,%gs:(%rax)",
+      "      58:\t65 c7 00 01 00 00 00 \tmovl   $0x1,%gs:(%rax)",
+      "      cb:\t65 8b 00             \tmov    %gs:(%rax),%eax",
+      "      ea:\t65 80 38 00          \tcmpb   $0x0,%gs:(%rax)",
+      "     117:\t65 83 3c 25 68 15 00 \tcmpl   $0xa,%gs:0x1568"
+    ],
+    "object_sha256": "2ce762c79f07d24547d18f8f294f05aec2274b3426bb576a03a27c6999987f85"
+  },
+  "runtime_wrgsbase": [
+    "   191c2:\tf3 48 0f ae d8       \twrgsbase %rax",
+    "   1a90c:\tf3 48 0f ae d8       \twrgsbase %rax",
+    "   301e5:\tf3 48 0f ae d8       \twrgsbase %rax"
+  ],
+  "wamr_commit": "f92937e8387c187ff807cc3a4cca43a5335c9e3b",
+  "compiler": "wamrc 1.2.3"
+}

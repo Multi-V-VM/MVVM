@@ -1,0 +1,417 @@
+[
+  {
+    "module": "env",
+    "name": "memory",
+    "kind": "memory"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "args_get",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "args_sizes_get",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "environ_get",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "environ_sizes_get",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "clock_res_get",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "clock_time_get",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "fd_advise",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "fd_close",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "fd_fdstat_get",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "fd_fdstat_set_flags",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "fd_filestat_get",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "fd_filestat_set_size",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "fd_filestat_set_times",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "fd_pread",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "fd_prestat_get",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "fd_prestat_dir_name",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "fd_pwrite",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "fd_read",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "fd_readdir",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "fd_renumber",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "fd_seek",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "fd_sync",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "fd_tell",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "fd_write",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "path_create_directory",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "path_filestat_get",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "path_filestat_set_times",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "path_link",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "path_readlink",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "path_remove_directory",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "path_rename",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "path_symlink",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "path_unlink_file",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "poll_oneoff",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "proc_exit",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "sched_yield",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "random_get",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "sock_recv",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "sock_send",
+    "kind": "function"
+  },
+  {
+    "module": "wasi_snapshot_preview1",
+    "name": "sock_shutdown",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "fd_dup",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "fd_dup2",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "fd_pipe",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "tty_get",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "tty_set",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "getcwd",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "chdir",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "callback_signal",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "thread_parallelism",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "thread_signal",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "futex_wait",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "futex_wake",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "futex_wake_all",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "thread_exit",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "path_open2",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "fd_fdflags_get",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "fd_fdflags_set",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "proc_exec3",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "proc_id",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "proc_parent",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "proc_signal",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "proc_signals_get",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "proc_signals_sizes_get",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "sock_addr_local",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "sock_addr_peer",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "sock_open",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "sock_pair",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "sock_set_opt_flag",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "sock_get_opt_flag",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "sock_set_opt_time",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "sock_get_opt_time",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "sock_set_opt_size",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "sock_get_opt_size",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "sock_bind",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "sock_listen",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "sock_accept_v2",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "sock_connect",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "sock_recv_from",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "sock_send_to",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "sock_send_file",
+    "kind": "function"
+  },
+  {
+    "module": "wasix_32v1",
+    "name": "resolve",
+    "kind": "function"
+  },
+  {
+    "module": "wasi",
+    "name": "thread-spawn",
+    "kind": "function"
+  }
+]
