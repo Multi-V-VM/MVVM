@@ -1,0 +1,148 @@
+{
+  "runtime": "WAMR 2.4.5",
+  "aot_format_version": 5,
+  "samples": {
+    "linpack.plain": {
+      "actual_aot_sha256": "d0628605c7701e6761d05eeab8e571d7349e71d2c6fe296a90d2576267b7db37",
+      "text_sha256": "a5783d86d6b8407e42050bf4fa1f3582f102cb807ab00e3cec19b219741c517b",
+      "gs_instruction_count": 0,
+      "examples": []
+    },
+    "linpack.segue": {
+      "actual_aot_sha256": "54bee720913ae8c47038112e319f8f19087bbb8dda803b1b9d41ce5267c4b68e",
+      "text_sha256": "ef609d83b0dd53ed76ea41e002f332442c17a4eec42c7a6331dd5183dfb5436a",
+      "gs_instruction_count": 3085,
+      "examples": [
+        "      8d:\t65 83 38 00          \tcmpl   $0x0,%gs:(%rax)",
+        "      97:\t65 c7 00 01 00 00 00 \tmovl   $0x1,%gs:(%rax)",
+        "     1a2:\t65 0f b6 11          \tmovzbl %gs:(%rcx),%edx",
+        "     1e1:\t65 0f be 09          \tmovsbl %gs:(%rcx),%ecx"
+      ]
+    },
+    "llama.plain": {
+      "actual_aot_sha256": "a5750cd945edb1daacc4e76102e125ba1c83ead55f39d31914d475fe061d3be4",
+      "text_sha256": "a93136bda77b81865d9dfb48136247c1db4a64c51bd438c07400cfe1e280c2e2",
+      "gs_instruction_count": 0,
+      "examples": []
+    },
+    "llama.segue": {
+      "actual_aot_sha256": "4ad8363c446ba43ef8e43ae570ca86aa9a25c1ce3b2d989246b5e9cf71f9ec67",
+      "text_sha256": "b1a8eeb337c36a06a17f8e7144dad96fb400b2d0df9cda0b2067ec65d2198bfa",
+      "gs_instruction_count": 6219,
+      "examples": [
+        "      2f:\t65 83 39 00          \tcmpl   $0x0,%gs:(%rcx)",
+        "      40:\t65 c7 01 01 00 00 00 \tmovl   $0x1,%gs:(%rcx)",
+        "      71:\t65 41 8b 5d 00       \tmov    %gs:0x0(%r13),%ebx",
+        "      b2:\t65 41 8b 45 0c       \tmov    %gs:0xc(%r13),%eax"
+      ]
+    },
+    "bt.plain": {
+      "actual_aot_sha256": "1d16e802fd53c2f0ad5032bed3ed509ec3d91873740349ecab4ac67813977e7c",
+      "text_sha256": "8f2a52b9c7a1f6ee6f53b1da2cfdfb4a032b4ef3d1d8622a51f13c67e7380208",
+      "gs_instruction_count": 0,
+      "examples": []
+    },
+    "bt.segue": {
+      "actual_aot_sha256": "71ceeef90c7294dc026dccf825041510d8aebfd20ecf822a46018f0fffe89549",
+      "text_sha256": "5add1cd067d659e6d2a72f877f7351dd4ba600880909b4d38ab5c24c4ff07a09",
+      "gs_instruction_count": 15727,
+      "examples": [
+        "      2f:\t65 83 39 00          \tcmpl   $0x0,%gs:(%rcx)",
+        "      40:\t65 c7 01 01 00 00 00 \tmovl   $0x1,%gs:(%rcx)",
+        "      ab:\t65 8b 00             \tmov    %gs:(%rax),%eax",
+        "      ca:\t65 80 38 00          \tcmpb   $0x0,%gs:(%rax)"
+      ]
+    },
+    "cg.plain": {
+      "actual_aot_sha256": "0679347108d4e9eb09c0a1c657745900d45a837646ad981ef7076421cc6378a7",
+      "text_sha256": "d304c806fdf4def147d46418ce4c744d8644628be7591b056430209451479626",
+      "gs_instruction_count": 0,
+      "examples": []
+    },
+    "cg.segue": {
+      "actual_aot_sha256": "e55ca1082cb2e61288edae6778a810892116e59e6d9c87617e81a031d6d26ee2",
+      "text_sha256": "38205352e060b283cec8ce742a3d667fba72b333be44db974d6fa79b99bf2b9d",
+      "gs_instruction_count": 2133,
+      "examples": [
+        "      1f:\t65 83 39 00          \tcmpl   $0x0,%gs:(%rcx)",
+        "      30:\t65 c7 01 01 00 00 00 \tmovl   $0x1,%gs:(%rcx)",
+        "      7e:\t65 c6 04 25 04 13 00 \tmovb   $0x1,%gs:0x1304",
+        "      87:\t65 c6 04 25 08 13 00 \tmovb   $0x1,%gs:0x1308"
+      ]
+    },
+    "ft.plain": {
+      "actual_aot_sha256": "69b6256a3c39e17cf1977e607bc683bb4bce60f0e2306e448fe586cd671796b1",
+      "text_sha256": "5a7a20243fee86b2bcdeff48cdc9f2d0e4286645b626618783500967bab65f3a",
+      "gs_instruction_count": 0,
+      "examples": []
+    },
+    "ft.segue": {
+      "actual_aot_sha256": "77b01c93050a85174d110a807375e537227d42c494fca8c2b088ecf8173f963d",
+      "text_sha256": "07c97d8ae81deb5e5c4ace5da3b00f06dcd7fca1b3ecfb11aa2dcaad63d883d5",
+      "gs_instruction_count": 6129,
+      "examples": [
+        "      1f:\t65 83 39 00          \tcmpl   $0x0,%gs:(%rcx)",
+        "      30:\t65 c7 01 01 00 00 00 \tmovl   $0x1,%gs:(%rcx)",
+        "      7e:\t65 48 c7 04 25 c0 56 \tmovq   $0x0,%gs:0x1aa56c0",
+        "      8b:\t65 48 c7 04 25 c8 56 \tmovq   $0x0,%gs:0x1aa56c8"
+      ]
+    },
+    "lu.plain": {
+      "actual_aot_sha256": "7d519c1f0865232786ed4ca813a70821ba3d8c018582acfa9d9fe88073fac0a6",
+      "text_sha256": "6930d3bdc2500d7247323933d35d3a3a3762ed3f20b88b3aeb4317e990aa298f",
+      "gs_instruction_count": 0,
+      "examples": []
+    },
+    "lu.segue": {
+      "actual_aot_sha256": "5dd61beb91ca8307a0e18fa009542f2006cb9586853bb338a377a8dd1380417e",
+      "text_sha256": "24466ab81fefb9885d4f01d23b0066a1ed8d8962f528f5699c3007542556c27c",
+      "gs_instruction_count": 11187,
+      "examples": [
+        "      2f:\t65 83 39 00          \tcmpl   $0x0,%gs:(%rcx)",
+        "      40:\t65 c7 01 01 00 00 00 \tmovl   $0x1,%gs:(%rcx)",
+        "      9a:\t65 80 3c 25 f5 07 00 \tcmpb   $0x0,%gs:0x7f5",
+        "      a5:\t65 80 3c 25 f6 07 00 \tcmpb   $0x0,%gs:0x7f6"
+      ]
+    },
+    "mg.plain": {
+      "actual_aot_sha256": "13b328fafb167dcdf8914e17bd231dbd99d264bda9aad4398cfb7cd51818d32d",
+      "text_sha256": "182e283fca46bf26747dde67fdd889818db7ccca0d3f0efb2ae34e5b38e95d30",
+      "gs_instruction_count": 0,
+      "examples": []
+    },
+    "mg.segue": {
+      "actual_aot_sha256": "68f7e608b8174e24d0737753ac97c18185d348225a7e1cbc86bd430e9de1a13f",
+      "text_sha256": "0a5d73ca0bc2248e52d2814f7a4fe41b57d86734446ce7e184d1a3df8a739d21",
+      "gs_instruction_count": 9048,
+      "examples": [
+        "      2f:\t65 83 39 00          \tcmpl   $0x0,%gs:(%rcx)",
+        "      40:\t65 c7 01 01 00 00 00 \tmovl   $0x1,%gs:(%rcx)",
+        "      95:\t65 48 c7 04 25 68 17 \tmovq   $0x0,%gs:0x1768",
+        "      a2:\t65 48 c7 04 25 70 17 \tmovq   $0x0,%gs:0x1770"
+      ]
+    },
+    "sp.plain": {
+      "actual_aot_sha256": "da42342652cf840cbc5c2320f444b326b989a7e6309e8ca8f0280079d33aadf2",
+      "text_sha256": "d421934e78e9fe07f1445ae85c296414b0749c30001aa9f17c5c07ded474753e",
+      "gs_instruction_count": 0,
+      "examples": []
+    },
+    "sp.segue": {
+      "actual_aot_sha256": "854156b6a1534a596fa4b8eb79e37a4d7cbcab5fba00233b9c3cfb1d8f46df80",
+      "text_sha256": "68a702f1e20dc967834b992e55a5ea1d4c01e7547b86324a393ef84d3660475c",
+      "gs_instruction_count": 40530,
+      "examples": [
+        "      2f:\t65 83 39 00          \tcmpl   $0x0,%gs:(%rcx)",
+        "      40:\t65 c7 01 01 00 00 00 \tmovl   $0x1,%gs:(%rcx)",
+        "      bb:\t65 8b 00             \tmov    %gs:(%rax),%eax",
+        "      da:\t65 80 38 00          \tcmpb   $0x0,%gs:(%rax)"
+      ]
+    }
+  },
+  "runtime_wrgsbase": [
+    "  50bd7b:\tf3 48 0f ae d8       \twrgsbase %rax",
+    "  50d449:\tf3 48 0f ae d8       \twrgsbase %rax",
+    "  58dfca:\tf3 48 0f ae d8       \twrgsbase %rax"
+  ],
+  "runtime_sha256": "eb27b58e779104022d3a7bc489f5a61f5857222eb699fabbfa8b787a88654027"
+}

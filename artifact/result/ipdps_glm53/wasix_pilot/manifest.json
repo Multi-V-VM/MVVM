@@ -1,0 +1,23 @@
+{
+  "runtime": "wasix",
+  "provider": "zhipu",
+  "endpoint": "https://api.z.ai/api/anthropic/v1/messages",
+  "selected": [
+    "astropy__astropy-12907"
+  ],
+  "max_turns": 12,
+  "max_output_tokens_per_turn": 8192,
+  "reasoning_effort": "high",
+  "model": "glm-5.3",
+  "agent_sha256": "30da2355fe307b5266d6ca6993d2836fa2c07f1c78b3fa577da05206c30b19b3",
+  "status": "inference_attempts_complete_ungraded",
+  "predictions_ungraded": true,
+  "runs": [
+    {
+      "instance_id": "astropy__astropy-12907",
+      "returncode": 1,
+      "wall_ms": 63969.83622200787,
+      "prediction_written": false
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "runtime": "native",
+  "instance_id": "astropy__astropy-6938",
+  "prediction_written": true,
+  "official_evaluation": true,
+  "command": [
+    "/root/MVVM/artifact/tools/swebench-venv/bin/python",
+    "-m",
+    "swebench.harness.run_evaluation",
+    "--dataset_name",
+    "/root/MVVM/artifact/result/ipdps_glm53/evaluation_tasks.json",
+    "--predictions_path",
+    "/root/MVVM/artifact/result/ipdps_glm53/native_10/astropy__astropy-6938/prediction.jsonl",
+    "--instance_ids",
+    "astropy__astropy-6938",
+    "--max_workers",
+    "1",
+    "--timeout",
+    "900",
+    "--run_id",
+    "mvvm-glm53-native-astropy__astropy-6938-20260930",
+    "--report_dir",
+    "/root/MVVM/artifact/result/ipdps_glm53/evaluation/native/astropy__astropy-6938"
+  ],
+  "returncode": 0,
+  "wall_s": 49.49956013698829,
+  "reports": [
+    "evaluation/native/astropy__astropy-6938/logs/run_evaluation/mvvm-glm53-native-astropy__astropy-6938-20260930/glm-5.3/astropy__astropy-6938/report.json"
+  ],
+  "status": "report_available",
+  "resolved": true,
+  "report": {
+    "astropy__astropy-6938": {
+      "patch_is_None": false,
+      "patch_exists": true,
+      "patch_successfully_applied": true,
+      "resolved": true,
+      "infra_failure": false,
+      "tests_status": {
+        "FAIL_TO_PASS": {
+          "success": [
+            "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_ascii_table_data",
+            "astropy/io/fits/tests/test_table.py::TestTableFunctions::test_ascii_table"
+          ],
+          "failure": []
+        },
+        "PASS_TO_PASS": {
+          "success": [
+            "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_sample_file",
+            "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_image_create",
+            "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_scaled_data",
+            "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_scaled_data_auto_rescale",
+            "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_uint16_data",
+            "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_groups_hdu_data",
+            "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_open_with_no_keywords",
+            "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_writeto_convenience",
+            "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_hdu_writeto",
+            "astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_datasum_only",
+            "astropy/io/fits/tests/test_table.py::test_regression_scalar_indexing"
+          ],
+          "failure": []
+        },
+        "FAIL_TO_FAIL": {
+          "success": [],
+          "failure": []
+        },
+        "PASS_TO_FAIL": {
+          "success": [],
+          "failure": []
+        }
+      }
+    }
+  }
+}

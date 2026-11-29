@@ -1,0 +1,33 @@
+2026-09-30 18:56:43,598 - INFO - Creating container for astropy__astropy-6938...
+2026-09-30 18:56:43,908 - INFO - Container for astropy__astropy-6938 created: b7c8e6b0ae77632399dfe5946fae267dd8ca2215e304fe97157fc2ab4284b6a8
+2026-09-30 18:56:44,167 - INFO - Container for astropy__astropy-6938 started: b7c8e6b0ae77632399dfe5946fae267dd8ca2215e304fe97157fc2ab4284b6a8
+2026-09-30 18:56:44,167 - INFO - Intermediate patch for astropy__astropy-6938 written to logs/run_evaluation/mvvm-glm53-wasix-astropy__astropy-6938-20260930/glm-5.3/astropy__astropy-6938/patch.diff, now applying to container...
+2026-09-30 18:56:44,232 - INFO - Failed to apply patch to container: git apply --verbose
+2026-09-30 18:56:44,609 - INFO - Failed to apply patch to container: git apply --verbose --3way
+2026-09-30 18:56:44,831 - INFO - Failed to apply patch to container: git apply --verbose --reject
+2026-09-30 18:56:45,035 - INFO - Failed to apply patch to container: patch --batch --forward --fuzz=5 -p1 -i
+2026-09-30 18:56:45,068 - INFO - >>>>> Patch Apply Failed:
+patching file CHANGES.rst
+Hunk #1 succeeded at 369 (offset 1 line).
+patching file astropy/io/fits/fitsrec.py
+patch: **** malformed patch at line 30: diff --git a/astropy/io/fits/tests/test_table.py b/astropy/io/fits/tests/test_table.py
+
+
+2026-09-30 18:56:45,069 - INFO - Traceback (most recent call last):
+  File "/root/MVVM/artifact/tools/swebench-venv/lib/python3.14/site-packages/swebench/harness/run_evaluation.py", line 333, in run_instance
+    raise EvaluationError(
+    ...<3 lines>...
+    )
+swebench.harness.utils.EvaluationError: Error in evaluation for astropy__astropy-6938: >>>>> Patch Apply Failed:
+patching file CHANGES.rst
+Hunk #1 succeeded at 369 (offset 1 line).
+patching file astropy/io/fits/fitsrec.py
+patch: **** malformed patch at line 30: diff --git a/astropy/io/fits/tests/test_table.py b/astropy/io/fits/tests/test_table.py
+
+
+Check (logs/run_evaluation/mvvm-glm53-wasix-astropy__astropy-6938-20260930/glm-5.3/astropy__astropy-6938/run_instance.log) for more information.
+
+2026-09-30 18:56:45,069 - INFO - Attempting to stop container sweb.eval.astropy__astropy-6938.mvvm-glm53-wasix-astropy__astropy-6938-20260930...
+2026-09-30 18:57:01,296 - INFO - Container sweb.eval.astropy__astropy-6938.mvvm-glm53-wasix-astropy__astropy-6938-20260930 stopped successfully.
+2026-09-30 18:57:01,296 - INFO - Attempting to remove container sweb.eval.astropy__astropy-6938.mvvm-glm53-wasix-astropy__astropy-6938-20260930...
+2026-09-30 18:57:01,467 - INFO - Container sweb.eval.astropy__astropy-6938.mvvm-glm53-wasix-astropy__astropy-6938-20260930 removed successfully.

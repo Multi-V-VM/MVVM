@@ -1,0 +1,38 @@
+[
+  {
+    "runtime": "native",
+    "returncode": 0,
+    "stdout": "{\"instance_id\":\"fixture__only-1\",\"status\":\"prediction_written_ungraded\",\"calls\":2}\n",
+    "stderr": "",
+    "seconds": 0.10444408000330441,
+    "valid": true,
+    "metrics": {
+      "calls": 2,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "api_ms": 26.273059999999997,
+      "total_ms": 27.073806,
+      "version": "v22.22.1",
+      "arch": "x64",
+      "inference": "retrieval-and-patch; ungraded"
+    }
+  },
+  {
+    "runtime": "wasix",
+    "returncode": 0,
+    "stdout": "{\"instance_id\":\"fixture__only-1\",\"status\":\"prediction_written_ungraded\",\"calls\":2}\n",
+    "stderr": "",
+    "seconds": 3.781416932994034,
+    "valid": true,
+    "metrics": {
+      "calls": 2,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "api_ms": 355.220318,
+      "total_ms": 376.525877,
+      "version": "v25.0.0-pre",
+      "arch": "wasm32",
+      "inference": "retrieval-and-patch; ungraded"
+    }
+  }
+]

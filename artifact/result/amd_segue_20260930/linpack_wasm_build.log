@@ -1,0 +1,7 @@
+/root/MVVM/artifact/result/amd_segue_20260930/source/linpack/linpack.c:254:9: warning: a function declaration without a prototype is deprecated in all versions of C and is treated as a zero-parameter prototype in C23, conflicting with a previous declaration [-Wdeprecated-non-prototype]
+  254 |     int idamax(),j,k,kp1,l,nm1;
+      |         ^
+/root/MVVM/artifact/result/amd_segue_20260930/source/linpack/linpack.c:62:13: note: conflicting prototype is here
+   62 | static int  idamax   (int n,REAL *dx,int incx);
+      |             ^
+1 warning generated.

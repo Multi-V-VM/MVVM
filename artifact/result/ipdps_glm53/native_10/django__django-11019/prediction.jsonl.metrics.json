@@ -1,0 +1,110 @@
+{
+  "provider": "zhipu",
+  "endpoint": "https://api.z.ai/api/anthropic/v1/messages",
+  "requested_model": "glm-5.3",
+  "max_turns": 24,
+  "max_output_tokens": 8192,
+  "reasoning_effort": "high",
+  "calls": 5,
+  "inputTokens": 19526,
+  "outputTokens": 16911,
+  "api_ms": 185669.70820400002,
+  "total_ms": 185672.958888,
+  "version": "v22.22.1",
+  "arch": "x64",
+  "status": "failed",
+  "error": "incomplete response: max_tokens",
+  "turns": [
+    {
+      "turn": 0,
+      "returned_model": "glm-5.3",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 660,
+        "output_tokens": 50,
+        "cache_read_input_tokens": 0,
+        "server_tool_use": {
+          "web_search_requests": 0
+        },
+        "service_tier": "standard"
+      },
+      "api_ms": 5455.061633,
+      "tool_names": [
+        "list_files",
+        "read_file"
+      ]
+    },
+    {
+      "turn": 1,
+      "returned_model": "glm-5.3",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 2075,
+        "output_tokens": 2767,
+        "cache_read_input_tokens": 640,
+        "server_tool_use": {
+          "web_search_requests": 0
+        },
+        "service_tier": "standard"
+      },
+      "api_ms": 26242.168415,
+      "tool_names": [
+        "read_file",
+        "read_file"
+      ]
+    },
+    {
+      "turn": 2,
+      "returned_model": "glm-5.3",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 5576,
+        "output_tokens": 5863,
+        "cache_read_input_tokens": 2688,
+        "server_tool_use": {
+          "web_search_requests": 0
+        },
+        "service_tier": "standard"
+      },
+      "api_ms": 60636.995442,
+      "tool_names": [
+        "read_file"
+      ]
+    },
+    {
+      "turn": 3,
+      "returned_model": "glm-5.3",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 8481,
+        "output_tokens": 39,
+        "cache_read_input_tokens": 8256,
+        "server_tool_use": {
+          "web_search_requests": 0
+        },
+        "service_tier": "standard"
+      },
+      "api_ms": 4631.08173,
+      "tool_names": [
+        "read_file"
+      ]
+    },
+    {
+      "turn": 4,
+      "returned_model": "glm-5.3",
+      "stop_reason": "max_tokens",
+      "usage": {
+        "input_tokens": 2734,
+        "output_tokens": 8192,
+        "cache_read_input_tokens": 16704,
+        "server_tool_use": {
+          "web_search_requests": 0
+        },
+        "service_tier": "standard"
+      },
+      "api_ms": 88704.400984,
+      "tool_names": []
+    }
+  ],
+  "inference": "retrieval-and-patch; ungraded"
+}

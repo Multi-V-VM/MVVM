@@ -1,0 +1,136 @@
+diff --git a/CHANGES.rst b/CHANGES.rst
+index 1111111..2222222 100644
+--- a/CHANGES.rst
++++ b/CHANGES.rst
+@@ -1,3 +1,14 @@
++Version 5.3 (unreleased)
++========================
++
++Bug Fixes
++---------
++
++astropy.io.ascii
++^^^^^^^^^^^^^^^^
++
++- The ``ascii.qdp`` reader no longer requires QDP commands such as ``READ SERR``
++  to be written in upper case; commands are now interpreted case-insensitively,
++  as QDP itself does. [#14380]
++
+ Version 5.2.2 (2023-03-28)
+ =========================
+ 
+diff --git a/astropy/io/ascii/qdp.py b/astropy/io/ascii/qdp.py
+index 3333333..4444444 100644
+--- a/astropy/io/ascii/qdp.py
++++ b/astropy/io/ascii/qdp.py
+@@ -33,6 +33,10 @@ def _line_type(line, delimiter=None):
+     --------
+     >>> _line_type("READ SERR 3")
+     'command'
++    >>> _line_type("READ TERR 3")
++    'command'
++    >>> _line_type("read serr 3")
++    'command'
+     >>> _line_type(" \n    !some gibberish")
+     'comment'
+     >>> _line_type("   ")
+@@ -68,7 +72,9 @@ def _line_type(line, delimiter=None):
+     _new_re = rf"NO({sep}NO)+"
+     _data_re = rf"({_decimal_re}|NO|[-+]?nan)({sep}({_decimal_re}|NO|[-+]?nan))*)"
+     _type_re = rf"^\s*((?P<command>{_command_re})|(?P<new>{_new_re})|(?P<data>{_data_re})?\s*(\!(?P<comment>.*))?\s*$"
+-    _line_type_re = re.compile(_type_re)
++    # QDP is case-insensitive for commands and for the NO/nan keywords, so
++    # e.g. "read serr 3" is a valid command line
++    _line_type_re = re.compile(_type_re, re.IGNORECASE)
+     line = line.strip()
+     if not line:
+         return "comment"
+@@ -553,7 +559,9 @@ class QDP(basic.Basic):
+     which mean that after data column 1 there will be two error columns
+     containing its positive and engative error bars, then data column 2 without
+     error bars, then column 3, then a column with the symmetric error of column
+-    3, then the remaining data columns.
++    3, then the remaining data columns. Commands are case-insensitive, so
++    ``read terr 1`` and ``READ TERR 1`` are equivalent (even though the writer
++    always uses upper case).
+ 
+     As explained below, table headers are highly inconsistent. Possible
+     comments containing column names will be ignored and columns will be called
+diff --git a/astropy/io/ascii/tests/test_qdp.py b/astropy/io/ascii/tests/test_qdp.py
+index 5555555..6666666 100644
+--- a/astropy/io/ascii/tests/test_qdp.py
++++ b/astropy/io/ascii/tests/test_qdp.py
+@@ -243,3 +243,56 @@ def test_get_lines_from_qdp(tmp_path):
+     for i, line in enumerate(["A", "B"]):
+         assert file_output[i] == line
+         assert list_output[i] == line
+         assert text_output[i] == line
++
++
++@pytest.mark.parametrize(
++    "command, colnames",
++    [
++        # Commands were already accepted in upper case
++        ("READ SERR 1 2", ["col1", "col1_err", "col2", "col2_err"]),
++        ("READ TERR 1", ["col1", "col1_perr", "col1_nerr", "col2"]),
++        # ...but they should also be accepted in any other case combination
++        ("read serr 1 2", ["col1", "col1_err", "col2", "col2_err"]),
++        ("read terr 1", ["col1", "col1_perr", "col1_nerr", "col2"]),
++        ("Read Serr 1 2", ["col1", "col1_err", "col2", "col2_err"]),
++        ("reAd TerR 1", ["col1", "col1_perr", "col1_nerr", "col2"]),
++    ],
++)
++def test_read_commands_case_insensitive(command, colnames):
++    # Regression test for the case-insensitivity of QDP commands
++    example_qdp = f"""
++        {command}
++        1 0.5 1 0.5
++        """
++    table = Table.read(example_qdp, format="ascii.qdp", table_id=0)
++    assert table.colnames == colnames
++    assert np.allclose(table["col1"], [1])
++    assert np.allclose(table["col2"], [1])
++
++
++def test_read_lowercase_errors(tmp_path):
++    # Example from the bug report: lowercase commands should just work
++    example_qdp = """
++        read serr 1 2
++        1 0.5 1 0.5
++        """
++    path = tmp_path / "test.qdp"
++    with open(path, "w") as fp:
++        print(example_qdp, file=fp)
++
++    dat = ascii.read(str(path), format="qdp", table_id=0)
++    t = Table.read(str(path), format="ascii.qdp", table_id=0)
++
++    for table in [dat, t]:
++        assert table.colnames == ["col1", "col1_err", "col2", "col2_err"]
++        assert np.allclose(table["col1_err"], [0.5])
++        assert np.allclose(table["col2_err"], [0.5])
++
++
++def test_roundtrip_lowercase_commands(tmp_path):
++    example_qdp = """
++        ! Initial comment line 1
++        ! Initial comment line 2
++        read terr 1
++        READ SERR 3
++        ! Table 0 comment
++        !a a(pos) a(neg) b c ce d
++        53000.5   0.25  -0.5   1  1.5  3.5 2
++        54000.5   1.25  -1.5   2  2.5  4.5 3
++        """
++    test_file = tmp_path / "test.qdp"
++
++    t = Table.read(
++        example_qdp, format="ascii.qdp", table_id=0, names=["a", "b", "c", "d"]
++    )
++    assert t.colnames == ["a", "a_perr", "a_nerr", "b", "c", "c_err", "d"]
++
++    t.write(test_file, err_specs={"terr": [1], "serr": [3]})
++    t2 = Table.read(test_file, names=["a", "b", "c", "d"], table_id=0)
++
++    for col1, col2 in zip(t.itercols(), t2.itercols()):
++        assert np.allclose(col1, col2, equal_nan=True)

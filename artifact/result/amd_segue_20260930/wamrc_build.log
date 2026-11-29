@@ -1,0 +1,124 @@
+[  1%] Building C object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm.c.o
+[  2%] Building CXX object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra.cpp.o
+[  3%] Building CXX object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra2.cpp.o
+[ 63%] Built target vmlib
+[ 64%] Building CXX object CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp.o
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm.c: In function ‘aot_create_comp_context’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm.c:2322:31: error: implicit declaration of function ‘LLVMOrcThreadSafeContextGetContext’ [-Wimplicit-function-declaration]
+ 2322 |     if (!(comp_ctx->context = LLVMOrcThreadSafeContextGetContext(
+      |                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm.c:2322:29: error: assignment to ‘LLVMContextRef’ {aka ‘struct LLVMOpaqueContext *’} from ‘int’ makes pointer from integer without a cast [-Wint-conversion]
+ 2322 |     if (!(comp_ctx->context = LLVMOrcThreadSafeContextGetContext(
+      |                             ^
+gmake[2]: *** [CMakeFiles/aotclib.dir/build.make:275: CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm.c.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra2.cpp:61:26: error: ‘Level’ in namespace ‘llvm::CodeGenOpt’ does not name a type; did you mean ‘getLevel’?
+   61 | static llvm::CodeGenOpt::Level
+      |                          ^~~~~
+      |                          getLevel
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra2.cpp: In function ‘LLVMOpaqueTargetMachine* LLVMCreateTargetMachineWithOpts(LLVMTargetRef, const char*, const char*, const char*, LLVMCodeGenOptLevel, LLVMRelocMode, LLVMCodeModel, bool, const char*)’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra2.cpp:138:22: error: no matching function for call to ‘convert(LLVMCodeGenOptLevel&)’
+  138 |     auto ol = convert(opt_level);
+      |               ~~~~~~~^~~~~~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra2.cpp:138:22: note: there are 2 candidates
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra2.cpp:31:1: note: candidate 1: ‘llvm::Optional<llvm::Reloc::Model> convert(LLVMRelocMode)’
+   31 | convert(LLVMRelocMode reloc_mode)
+      | ^~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra2.cpp:31:23: note: no known conversion for argument 1 from ‘LLVMCodeGenOptLevel’ to ‘LLVMRelocMode’
+   31 | convert(LLVMRelocMode reloc_mode)
+      |         ~~~~~~~~~~~~~~^~~~~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra2.cpp:79:1: note: candidate 2: ‘llvm::Optional<llvm::CodeModel::Model> convert(LLVMCodeModel, bool*)’
+   79 | convert(LLVMCodeModel code_model, bool *jit)
+      | ^~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra2.cpp:79:1: note: candidate expects 2 arguments, 1 provided
+gmake[2]: *** [CMakeFiles/aotclib.dir/build.make:303: CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_llvm_extra2.cpp.o] Error 1
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:45:40: error: ‘using llvm::orc::SymbolStringPtrBase::PoolEntry = using llvm::orc::SymbolStringPool::PoolMapEntry = class llvm::StringMapEntry<std::atomic<long unsigned int> >’ is protected within this context
+   45 |     using PoolEntry = SymbolStringPtr::PoolEntry;
+      |                                        ^~~~~~~~~
+In file included from /usr/lib/llvm-21/include/llvm/ExecutionEngine/Orc/CoreContainers.h:20,
+                 from /usr/lib/llvm-21/include/llvm/ExecutionEngine/Orc/MaterializationUnit.h:17,
+                 from /usr/lib/llvm-21/include/llvm/ExecutionEngine/Orc/AbsoluteSymbols.h:16,
+                 from /usr/lib/llvm-21/include/llvm/ExecutionEngine/Orc/LLJIT.h:17,
+                 from /root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:16:
+/usr/lib/llvm-21/include/llvm/ExecutionEngine/Orc/SymbolStringPool.h:111:9: note: declared protected here
+  111 |   using PoolEntry = SymbolStringPool::PoolMapEntry;
+      |         ^~~~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:46:43: error: ‘using llvm::orc::SymbolStringPtrBase::PoolEntryPtr = using llvm::orc::SymbolStringPtrBase::PoolEntry = using llvm::orc::SymbolStringPool::PoolMapEntry = class llvm::StringMapEntry<std::atomic<long unsigned int> >*’ is protected within this context
+   46 |     using PoolEntryPtr = SymbolStringPtr::PoolEntryPtr;
+      |                                           ^~~~~~~~~~~~
+/usr/lib/llvm-21/include/llvm/ExecutionEngine/Orc/SymbolStringPool.h:112:9: note: declared protected here
+  112 |   using PoolEntryPtr = PoolEntry *;
+      |         ^~~~~~~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp: In static member function ‘static llvm::orc::SymbolStringPtrBase::PoolEntry* llvm::orc::OrcV2CAPIHelper::moveFromSymbolStringPtr(llvm::orc::SymbolStringPtr)’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:52:29: error: ‘llvm::orc::SymbolStringPtrBase::PoolEntry* llvm::orc::SymbolStringPtrBase::S’ is protected within this context
+   52 |         std::swap(Result, S.S);
+      |                             ^
+/usr/lib/llvm-21/include/llvm/ExecutionEngine/Orc/SymbolStringPool.h:138:16: note: declared protected here
+  138 |   PoolEntryPtr S = nullptr;
+      |                ^
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp: In static member function ‘static llvm::orc::SymbolStringPtr llvm::orc::OrcV2CAPIHelper::moveToSymbolStringPtr(PoolEntryPtr)’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:60:11: error: ‘llvm::orc::SymbolStringPtrBase::PoolEntry* llvm::orc::SymbolStringPtrBase::S’ is protected within this context
+   60 |         S.S = P;
+      |           ^
+/usr/lib/llvm-21/include/llvm/ExecutionEngine/Orc/SymbolStringPool.h:138:16: note: declared protected here
+  138 |   PoolEntryPtr S = nullptr;
+      |                ^
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp: In static member function ‘static llvm::orc::SymbolStringPtr llvm::orc::OrcV2CAPIHelper::copyToSymbolStringPtr(PoolEntryPtr)’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:67:33: error: ‘llvm::orc::SymbolStringPtr::SymbolStringPtr(llvm::orc::SymbolStringPtrBase::PoolEntryPtr)’ is private within this context
+   67 |         return SymbolStringPtr(P);
+      |                                 ^
+/usr/lib/llvm-21/include/llvm/ExecutionEngine/Orc/SymbolStringPool.h:175:3: note: declared private here
+  175 |   SymbolStringPtr(PoolEntryPtr S) : SymbolStringPtrBase(S) { incRef(); }
+      |   ^~~~~~~~~~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp: In static member function ‘static llvm::orc::SymbolStringPtrBase::PoolEntry* llvm::orc::OrcV2CAPIHelper::getRawPoolEntryPtr(const llvm::orc::SymbolStringPtr&)’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:72:18: error: ‘llvm::orc::SymbolStringPtrBase::PoolEntry* llvm::orc::SymbolStringPtrBase::S’ is protected within this context
+   72 |         return S.S;
+      |                  ^
+/usr/lib/llvm-21/include/llvm/ExecutionEngine/Orc/SymbolStringPool.h:138:16: note: declared protected here
+  138 |   PoolEntryPtr S = nullptr;
+      |                ^
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp: In static member function ‘static void llvm::orc::OrcV2CAPIHelper::retainPoolEntry(PoolEntryPtr)’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:77:28: error: ‘llvm::orc::SymbolStringPtr::SymbolStringPtr(llvm::orc::SymbolStringPtrBase::PoolEntryPtr)’ is private within this context
+   77 |         SymbolStringPtr S(P);
+      |                            ^
+/usr/lib/llvm-21/include/llvm/ExecutionEngine/Orc/SymbolStringPool.h:175:3: note: declared private here
+  175 |   SymbolStringPtr(PoolEntryPtr S) : SymbolStringPtrBase(S) { incRef(); }
+      |   ^~~~~~~~~~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:78:11: error: ‘llvm::orc::SymbolStringPtrBase::PoolEntry* llvm::orc::SymbolStringPtrBase::S’ is protected within this context
+   78 |         S.S = nullptr;
+      |           ^
+/usr/lib/llvm-21/include/llvm/ExecutionEngine/Orc/SymbolStringPool.h:138:16: note: declared protected here
+  138 |   PoolEntryPtr S = nullptr;
+      |                ^
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp: In static member function ‘static void llvm::orc::OrcV2CAPIHelper::releasePoolEntry(PoolEntryPtr)’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:84:11: error: ‘llvm::orc::SymbolStringPtrBase::PoolEntry* llvm::orc::SymbolStringPtrBase::S’ is protected within this context
+   84 |         S.S = P;
+      |           ^
+/usr/lib/llvm-21/include/llvm/ExecutionEngine/Orc/SymbolStringPool.h:138:16: note: declared protected here
+  138 |   PoolEntryPtr S = nullptr;
+      |                ^
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp: At global scope:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:155:39: error: ‘GlobalValueSet’ is not a member of ‘llvm::orc::CompileOnDemandLayer’
+  155 | static Optional<CompileOnDemandLayer::GlobalValueSet>
+      |                                       ^~~~~~~~~~~~~~
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:155:53: error: template argument 1 is invalid
+  155 | static Optional<CompileOnDemandLayer::GlobalValueSet>
+      |                                                     ^
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp: In function ‘int PartitionFunction(GlobalValueSet)’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:226:12: error: cannot convert ‘GlobalValueSet’ {aka ‘std::set<const llvm::GlobalValue*>’} to ‘int’ in return
+  226 |     return Requested;
+      |            ^~~~~~~~~
+      |            |
+      |            GlobalValueSet {aka std::set<const llvm::GlobalValue*>}
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp: In function ‘LLVMOpaqueError* LLVMOrcCreateLLLazyJIT(LLVMOrcOpaqueLLLazyJIT**, LLVMOrcLLLazyJITBuilderRef)’:
+/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp:247:36: error: cannot convert ‘int(GlobalValueSet)’ {aka ‘int(std::set<const llvm::GlobalValue*>)’} to ‘llvm::orc::IRPartitionLayer::PartitionFunction’ {aka ‘std::function<std::optional<std::set<const llvm::GlobalValue*> >(std::set<const llvm::GlobalValue*>)>’}
+  247 |     lazy_jit->setPartitionFunction(PartitionFunction);
+      |                                    ^~~~~~~~~~~~~~~~~
+      |                                    |
+      |                                    int(GlobalValueSet) {aka int(std::set<const llvm::GlobalValue*>)}
+/usr/lib/llvm-21/include/llvm/ExecutionEngine/Orc/LLJIT.h:275:65: note: initializing argument 1 of ‘void llvm::orc::LLLazyJIT::setPartitionFunction(llvm::orc::IRPartitionLayer::PartitionFunction)’
+  275 |   void setPartitionFunction(IRPartitionLayer::PartitionFunction Partition) {
+      |                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~
+gmake[2]: *** [CMakeFiles/aotclib.dir/build.make:317: CMakeFiles/aotclib.dir/root/MVVM/lib/wasm-micro-runtime/core/iwasm/compilation/aot_orc_extra.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:290: CMakeFiles/aotclib.dir/all] Error 2
+gmake: *** [Makefile:136: all] Error 2

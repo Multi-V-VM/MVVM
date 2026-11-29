@@ -1,0 +1,29 @@
+{
+  "runtime": "wasix",
+  "instance_id": "astropy__astropy-14365",
+  "prediction_written": true,
+  "official_evaluation": false,
+  "command": [
+    "/root/MVVM/artifact/tools/swebench-venv/bin/python",
+    "-m",
+    "swebench.harness.run_evaluation",
+    "--dataset_name",
+    "/root/MVVM/artifact/result/ipdps_glm53/evaluation_tasks.json",
+    "--predictions_path",
+    "/root/MVVM/artifact/result/ipdps_glm53/wasix_10/astropy__astropy-14365/prediction.jsonl",
+    "--instance_ids",
+    "astropy__astropy-14365",
+    "--max_workers",
+    "1",
+    "--timeout",
+    "900",
+    "--run_id",
+    "mvvm-glm53-wasix-astropy__astropy-14365-20260930",
+    "--report_dir",
+    "/root/MVVM/artifact/result/ipdps_glm53/evaluation/wasix/astropy__astropy-14365"
+  ],
+  "returncode": 0,
+  "wall_s": 31.727847850008402,
+  "reports": [],
+  "status": "evaluation_error"
+}

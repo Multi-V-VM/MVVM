@@ -1,0 +1,21 @@
+runtime,instance_id,wall_s,agent_s,request_s,local_agent_s,calls,input_tokens,output_tokens,inference_status,error,prediction,patch_applies,official_report,grading_status,resolved
+native,astropy__astropy-12907,204.19515951898939,203.995846659,203.96753020100005,0.02831645799995749,24,85343,10453,prediction_written_ungraded,,True,False,False,evaluation_error,False
+native,astropy__astropy-14182,297.6292595510022,297.443753581,297.342785805,0.10096777600003407,24,54244,16982,failed,incomplete response: max_tokens,False,False,False,no_prediction,False
+native,astropy__astropy-14365,167.29525635100435,167.062154584,167.049845559,0.012309024999995017,13,32804,9864,prediction_written_ungraded,,True,False,False,evaluation_error,False
+native,astropy__astropy-14995,373.20845898501284,373.10445977,372.992810125,0.11164964499999769,17,52371,25781,failed,incomplete response: max_tokens,False,False,False,no_prediction,False
+native,astropy__astropy-6938,261.9795508609968,261.801333885,261.78535272499994,0.015981160000053934,24,68555,9166,prediction_written_ungraded,,True,True,True,report_available,True
+native,astropy__astropy-7746,249.81919681100408,249.725988542,249.671873058,0.05411548400000902,23,59095,13920,prediction_written_ungraded,,True,False,False,evaluation_error,False
+native,django__django-10914,208.259970315994,208.135166148,208.031437775,0.10372837299999083,24,57118,13171,prediction_written_ungraded,,True,False,False,evaluation_error,False
+native,django__django-10924,331.7120547310042,331.406026053,331.38933308599997,0.016692967000068164,24,43985,20021,failed,incomplete response: max_tokens,False,False,False,no_prediction,False
+native,django__django-11001,201.0662365819735,200.92829527199999,200.923747869,0.00454740299997502,7,21130,14789,failed,incomplete response: max_tokens,False,False,False,no_prediction,False
+native,django__django-11019,185.85407593799755,185.67295888799998,185.66970820400002,0.003250683999969624,5,19526,16911,failed,incomplete response: max_tokens,False,False,False,no_prediction,False
+wasix,astropy__astropy-12907,234.98900537400914,231.17742913,230.31511816699998,0.8623109630000254,21,66650,13165,failed,incomplete response: max_tokens,False,False,False,no_prediction,False
+wasix,astropy__astropy-14182,516.4617572280113,512.888653179,512.0834499270001,0.8052032519999776,24,78359,38347,failed,incomplete response: max_tokens,False,False,False,no_prediction,False
+wasix,astropy__astropy-14365,229.97224593099963,226.293617926,225.962712515,0.3309054110000143,11,30174,16613,prediction_written_ungraded,,True,False,False,evaluation_error,False
+wasix,astropy__astropy-14995,235.84163504200114,232.044398028,231.554891385,0.48950664300000063,14,50405,15657,prediction_written_ungraded,,True,False,False,evaluation_error,False
+wasix,astropy__astropy-6938,304.9932656279998,300.98926726400003,300.201800807,0.7874664570000605,24,67983,19230,prediction_written_ungraded,,True,False,False,evaluation_error,False
+wasix,astropy__astropy-7746,343.2503044780169,339.62505721,338.950882106,0.6741751040000236,24,85648,21597,failed,incomplete response: max_tokens,False,False,False,no_prediction,False
+wasix,django__django-10914,364.93339078099234,361.026124541,360.138064143,0.8880603980000015,24,66190,21467,prediction_written_ungraded,,True,False,False,evaluation_error,False
+wasix,django__django-10924,266.7378257770033,263.091337589,262.47314279999995,0.6181947890000301,24,41964,16787,failed,incomplete response: max_tokens,False,False,False,no_prediction,False
+wasix,django__django-11001,326.77286412299145,323.105136533,322.686755678,0.4183808549999958,15,43073,23566,prediction_written_ungraded,,True,False,True,report_available,True
+wasix,django__django-11019,218.13485614399542,214.678884003,214.36836369099998,0.31052031200003694,9,27538,17115,failed,incomplete response: max_tokens,False,False,False,no_prediction,False

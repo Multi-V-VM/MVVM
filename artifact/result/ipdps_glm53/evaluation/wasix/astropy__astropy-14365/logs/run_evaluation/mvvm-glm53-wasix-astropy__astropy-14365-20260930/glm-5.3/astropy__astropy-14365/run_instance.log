@@ -1,0 +1,31 @@
+2026-09-30 18:47:38,254 - INFO - Creating container for astropy__astropy-14365...
+2026-09-30 18:47:38,851 - INFO - Container for astropy__astropy-14365 created: 9da37efe000885a81373554e08eafeeb6de1afbd1122a566561a6889574374e1
+2026-09-30 18:47:39,196 - INFO - Container for astropy__astropy-14365 started: 9da37efe000885a81373554e08eafeeb6de1afbd1122a566561a6889574374e1
+2026-09-30 18:47:39,196 - INFO - Intermediate patch for astropy__astropy-14365 written to logs/run_evaluation/mvvm-glm53-wasix-astropy__astropy-14365-20260930/glm-5.3/astropy__astropy-14365/patch.diff, now applying to container...
+2026-09-30 18:47:39,254 - INFO - Failed to apply patch to container: git apply --verbose
+2026-09-30 18:47:39,715 - INFO - Failed to apply patch to container: git apply --verbose --3way
+2026-09-30 18:47:39,926 - INFO - Failed to apply patch to container: git apply --verbose --reject
+2026-09-30 18:47:40,143 - INFO - Failed to apply patch to container: patch --batch --forward --fuzz=5 -p1 -i
+2026-09-30 18:47:40,170 - INFO - >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/qdp.py
+Hunk #1 succeeded at 33 with fuzz 4.
+patching file astropy/io/ascii/tests/test_qdp.py
+patch: **** unexpected end of file in patch
+
+2026-09-30 18:47:40,171 - INFO - Traceback (most recent call last):
+  File "/root/MVVM/artifact/tools/swebench-venv/lib/python3.14/site-packages/swebench/harness/run_evaluation.py", line 333, in run_instance
+    raise EvaluationError(
+    ...<3 lines>...
+    )
+swebench.harness.utils.EvaluationError: Error in evaluation for astropy__astropy-14365: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/qdp.py
+Hunk #1 succeeded at 33 with fuzz 4.
+patching file astropy/io/ascii/tests/test_qdp.py
+patch: **** unexpected end of file in patch
+
+Check (logs/run_evaluation/mvvm-glm53-wasix-astropy__astropy-14365-20260930/glm-5.3/astropy__astropy-14365/run_instance.log) for more information.
+
+2026-09-30 18:47:40,171 - INFO - Attempting to stop container sweb.eval.astropy__astropy-14365.mvvm-glm53-wasix-astropy__astropy-14365-20260930...
+2026-09-30 18:47:55,724 - INFO - Container sweb.eval.astropy__astropy-14365.mvvm-glm53-wasix-astropy__astropy-14365-20260930 stopped successfully.
+2026-09-30 18:47:55,725 - INFO - Attempting to remove container sweb.eval.astropy__astropy-14365.mvvm-glm53-wasix-astropy__astropy-14365-20260930...
+2026-09-30 18:47:56,214 - INFO - Container sweb.eval.astropy__astropy-14365.mvvm-glm53-wasix-astropy__astropy-14365-20260930 removed successfully.

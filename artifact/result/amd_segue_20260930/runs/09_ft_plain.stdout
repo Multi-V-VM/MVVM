@@ -1,0 +1,36 @@
+
+
+ NAS Parallel Benchmarks 3.0 structured OpenMP C version - FT Benchmark
+
+ Size                : 128x128x 32
+ Iterations          :           6
+T =     1     Checksum =     5.673612178944e+02     5.293246849175e+02
+T =     2     Checksum =     5.631436885271e+02     5.282149986629e+02
+T =     3     Checksum =     5.594024089970e+02     5.270996558037e+02
+T =     4     Checksum =     5.560698047020e+02     5.260027904925e+02
+T =     5     Checksum =     5.530898991250e+02     5.249400845633e+02
+T =     6     Checksum =     5.504159734538e+02     5.239212247086e+02
+Result verification successful
+class = W
+
+
+ FT Benchmark Completed
+ Class           =                        W
+ Size            =              128x128x 32
+ Iterations      =                        6
+ Threads         =                        1
+ Time in seconds =                     0.12
+ Mop/s total     =                  3083.00
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =           3.0 structured
+ Compile date    =              30 Sep 2026
+
+ Compile options:
+    CC           = cc
+    CLINK        = cc
+    C_LIB        = (none)
+    C_INC        = -I../common
+    CFLAGS       = -O3 
+    CLINKFLAGS   = (none)
+    RAND         = randdp

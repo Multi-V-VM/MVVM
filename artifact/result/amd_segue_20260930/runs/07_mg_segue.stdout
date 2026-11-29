@@ -1,0 +1,34 @@
+
+
+ NAS Parallel Benchmarks 3.0 structured OpenMP C version - MG Benchmark
+
+ No input file. Using compiled defaults
+ Size:  64x 64x 64 (class W)
+ Iterations:  40
+ Initialization time:           0.020 seconds
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ L2 Norm is   2.503914064394e-18
+ Error is     4.148067914221e-30
+
+
+ MG Benchmark Completed
+ Class           =                        W
+ Size            =               64x 64x 64
+ Iterations      =                       40
+ Threads         =                        1
+ Time in seconds =                     0.06
+ Mop/s total     =                 11008.47
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =           3.0 structured
+ Compile date    =              30 Sep 2026
+
+ Compile options:
+    CC           = cc
+    CLINK        = cc
+    C_LIB        = (none)
+    C_INC        = -I../common
+    CFLAGS       = -O3 
+    CLINKFLAGS   = (none)
+    RAND         = randdp

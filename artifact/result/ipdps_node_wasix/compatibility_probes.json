@@ -1,0 +1,76 @@
+[
+  {
+    "runtime": "native",
+    "probe": "imul",
+    "command": [
+      "node",
+      "/root/MVVM/artifact/node_wasix/compatibility_probes.cjs",
+      "imul"
+    ],
+    "returncode": 0,
+    "stdout": "{\"probe\":\"imul\",\"checksum\":4249487696}\n",
+    "stderr": "",
+    "seconds": 0.18303692099289037
+  },
+  {
+    "runtime": "native",
+    "probe": "overflow",
+    "command": [
+      "node",
+      "/root/MVVM/artifact/node_wasix/compatibility_probes.cjs",
+      "overflow"
+    ],
+    "returncode": 0,
+    "stdout": "{\"probe\":\"overflow\",\"checksum\":2371999816}\n",
+    "stderr": "",
+    "seconds": 0.08427803299855441
+  },
+  {
+    "runtime": "wasix",
+    "probe": "imul",
+    "command": [
+      "/root/MVVM/artifact/tools/wasmer-7.4.2/bin/wasmer",
+      "run",
+      "--cranelift",
+      "--compiler-threads",
+      "2",
+      "--cache-dir",
+      "/root/MVVM/artifact/result/ipdps_node_wasix/cache",
+      "--no-tty",
+      "--volume",
+      "/root/MVVM/artifact/node_wasix:/code",
+      "/root/MVVM/artifact/result/ipdps_node_wasix/node.wasm",
+      "--",
+      "/code/compatibility_probes.cjs",
+      "imul"
+    ],
+    "returncode": 0,
+    "stdout": "<unknown>:0: Uncaught TypeError: MathImul\n",
+    "stderr": "WASM32_UNSUPPORTED_BUILTIN id=1515 name=MathImul\n",
+    "seconds": 3.516390015996876
+  },
+  {
+    "runtime": "wasix",
+    "probe": "overflow",
+    "command": [
+      "/root/MVVM/artifact/tools/wasmer-7.4.2/bin/wasmer",
+      "run",
+      "--cranelift",
+      "--compiler-threads",
+      "2",
+      "--cache-dir",
+      "/root/MVVM/artifact/result/ipdps_node_wasix/cache",
+      "--no-tty",
+      "--volume",
+      "/root/MVVM/artifact/node_wasix:/code",
+      "/root/MVVM/artifact/result/ipdps_node_wasix/node.wasm",
+      "--",
+      "/code/compatibility_probes.cjs",
+      "overflow"
+    ],
+    "returncode": 0,
+    "stdout": "{\"probe\":\"overflow\",\"checksum\":248247054}\n",
+    "stderr": "",
+    "seconds": 10.450566774990875
+  }
+]

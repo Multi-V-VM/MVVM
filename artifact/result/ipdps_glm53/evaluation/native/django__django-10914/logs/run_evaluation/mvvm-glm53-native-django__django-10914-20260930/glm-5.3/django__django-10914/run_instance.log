@@ -1,0 +1,36 @@
+2026-09-30 19:00:45,766 - INFO - Image not found locally, attempting to pull...
+2026-09-30 19:01:00,265 - INFO - Creating container for django__django-10914...
+2026-09-30 19:01:00,803 - INFO - Container for django__django-10914 created: c68b933fcbfa542cabc213bcfb9df1e7fe33be69d47d6dd1378bf0388e7254fb
+2026-09-30 19:01:01,071 - INFO - Container for django__django-10914 started: c68b933fcbfa542cabc213bcfb9df1e7fe33be69d47d6dd1378bf0388e7254fb
+2026-09-30 19:01:01,071 - INFO - Intermediate patch for django__django-10914 written to logs/run_evaluation/mvvm-glm53-native-django__django-10914-20260930/glm-5.3/django__django-10914/patch.diff, now applying to container...
+2026-09-30 19:01:01,143 - INFO - Failed to apply patch to container: git apply --verbose
+2026-09-30 19:01:02,038 - INFO - Failed to apply patch to container: git apply --verbose --3way
+2026-09-30 19:01:02,468 - INFO - Failed to apply patch to container: git apply --verbose --reject
+2026-09-30 19:01:02,615 - INFO - Failed to apply patch to container: patch --batch --forward --fuzz=5 -p1 -i
+2026-09-30 19:01:02,642 - INFO - >>>>> Patch Apply Failed:
+patching file django/conf/global_settings.py
+patching file docs/ref/settings.txt
+Hunk #1 succeeded at 1483 with fuzz 2 (offset -1 lines).
+patching file docs/releases/2.2.txt
+patch: **** malformed patch at line 52: diff --git a/tests/file_storage/tests.py b/tests/file_storage/tests.py
+
+
+2026-09-30 19:01:02,643 - INFO - Traceback (most recent call last):
+  File "/root/MVVM/artifact/tools/swebench-venv/lib/python3.14/site-packages/swebench/harness/run_evaluation.py", line 333, in run_instance
+    raise EvaluationError(
+    ...<3 lines>...
+    )
+swebench.harness.utils.EvaluationError: Error in evaluation for django__django-10914: >>>>> Patch Apply Failed:
+patching file django/conf/global_settings.py
+patching file docs/ref/settings.txt
+Hunk #1 succeeded at 1483 with fuzz 2 (offset -1 lines).
+patching file docs/releases/2.2.txt
+patch: **** malformed patch at line 52: diff --git a/tests/file_storage/tests.py b/tests/file_storage/tests.py
+
+
+Check (logs/run_evaluation/mvvm-glm53-native-django__django-10914-20260930/glm-5.3/django__django-10914/run_instance.log) for more information.
+
+2026-09-30 19:01:02,643 - INFO - Attempting to stop container sweb.eval.django__django-10914.mvvm-glm53-native-django__django-10914-20260930...
+2026-09-30 19:01:18,691 - INFO - Container sweb.eval.django__django-10914.mvvm-glm53-native-django__django-10914-20260930 stopped successfully.
+2026-09-30 19:01:18,691 - INFO - Attempting to remove container sweb.eval.django__django-10914.mvvm-glm53-native-django__django-10914-20260930...
+2026-09-30 19:01:19,196 - INFO - Container sweb.eval.django__django-10914.mvvm-glm53-native-django__django-10914-20260930 removed successfully.

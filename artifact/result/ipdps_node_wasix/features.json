@@ -1,0 +1,23 @@
+{
+  "command": [
+    "/root/MVVM/artifact/tools/wasmer-7.4.2/bin/wasmer",
+    "run",
+    "--cranelift",
+    "--compiler-threads",
+    "2",
+    "--cache-dir",
+    "/root/MVVM/artifact/result/ipdps_node_wasix/cache",
+    "--no-tty",
+    "--volume",
+    "/root/MVVM/artifact:/work",
+    "/root/MVVM/artifact/result/ipdps_node_wasix/node.wasm",
+    "--",
+    "/work/node_wasix/workloads.cjs",
+    "features",
+    "/work/result/ipdps_node_wasix/swebench_lite_10.json"
+  ],
+  "returncode": 0,
+  "stdout": "{\"mode\":\"features\",\"version\":\"v25.0.0-pre\",\"arch\":\"wasm32\",\"platform\":\"wasi\",\"sha256\":\"0502147546193747f5675ad91197f504ecc6d61fe1a4d39392ba7b26b8dfdbf0\",\"tasks\":10}\n",
+  "stderr": "",
+  "seconds": 3.914893173991004
+}

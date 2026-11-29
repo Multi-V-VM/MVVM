@@ -1,0 +1,25 @@
+/root/MVVM/artifact/result/amd_segue_20260930/source/nas/LU/lu.c:2264:29: warning: while loop has empty body [-Wempty-body]
+ 2264 |     while(fgetc(fp) != '\n'); while(fgetc(fp) != '\n');
+      |                             ^
+/root/MVVM/artifact/result/amd_segue_20260930/source/nas/LU/lu.c:2264:29: note: put the semicolon on a separate line to silence this warning
+/root/MVVM/artifact/result/amd_segue_20260930/source/nas/LU/lu.c:2268:29: warning: while loop has empty body [-Wempty-body]
+ 2268 |     while(fgetc(fp) != '\n'); while(fgetc(fp) != '\n');
+      |                             ^
+/root/MVVM/artifact/result/amd_segue_20260930/source/nas/LU/lu.c:2268:29: note: put the semicolon on a separate line to silence this warning
+/root/MVVM/artifact/result/amd_segue_20260930/source/nas/LU/lu.c:2272:29: warning: while loop has empty body [-Wempty-body]
+ 2272 |     while(fgetc(fp) != '\n'); while(fgetc(fp) != '\n');
+      |                             ^
+/root/MVVM/artifact/result/amd_segue_20260930/source/nas/LU/lu.c:2272:29: note: put the semicolon on a separate line to silence this warning
+/root/MVVM/artifact/result/amd_segue_20260930/source/nas/LU/lu.c:2276:29: warning: while loop has empty body [-Wempty-body]
+ 2276 |     while(fgetc(fp) != '\n'); while(fgetc(fp) != '\n');
+      |                             ^
+/root/MVVM/artifact/result/amd_segue_20260930/source/nas/LU/lu.c:2276:29: note: put the semicolon on a separate line to silence this warning
+/root/MVVM/artifact/result/amd_segue_20260930/source/nas/LU/lu.c:2280:29: warning: while loop has empty body [-Wempty-body]
+ 2280 |     while(fgetc(fp) != '\n'); while(fgetc(fp) != '\n');
+      |                             ^
+/root/MVVM/artifact/result/amd_segue_20260930/source/nas/LU/lu.c:2280:29: note: put the semicolon on a separate line to silence this warning
+/root/MVVM/artifact/result/amd_segue_20260930/source/nas/LU/lu.c:2285:29: warning: while loop has empty body [-Wempty-body]
+ 2285 |     while(fgetc(fp) != '\n'); while(fgetc(fp) != '\n');
+      |                             ^
+/root/MVVM/artifact/result/amd_segue_20260930/source/nas/LU/lu.c:2285:29: note: put the semicolon on a separate line to silence this warning
+6 warnings generated.

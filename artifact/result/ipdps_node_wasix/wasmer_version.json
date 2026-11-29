@@ -1,0 +1,23 @@
+{
+  "command": [
+    "taskset",
+    "-c",
+    "6,8",
+    "/root/MVVM/artifact/tools/wasmer-7.4.2/bin/wasmer",
+    "run",
+    "--cranelift",
+    "--compiler-threads",
+    "2",
+    "--cache-dir",
+    "/root/MVVM/artifact/result/ipdps_node_wasix/cache",
+    "--no-tty",
+    "/root/MVVM/artifact/result/ipdps_node_wasix/node.wasm",
+    "--",
+    "--version"
+  ],
+  "returncode": 0,
+  "stdout": "v25.0.0-pre\n",
+  "stderr": "",
+  "wall_seconds": 19.954747979994863,
+  "module_sha256": "3e0b4c9f9c258fef4ecf522bf86c42844d50368138abb86d5c2700775cf84a1d"
+}

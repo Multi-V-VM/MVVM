@@ -1,0 +1,165 @@
+{
+  "linpack": {
+    "sha256": "871306deeabdf751323f974a174284c6d8167a03d0a90dba88e619b0bee1ab89",
+    "static_simd_instructions": 42,
+    "opcodes": {
+      "v128.load": 16,
+      "f64x2.add": 6,
+      "v128.store": 9,
+      "f64x2.splat": 5,
+      "f64x2.mul": 5,
+      "f64x2.sub": 1
+    }
+  },
+  "llama": {
+    "sha256": "f6854db520b924029b8ec945251004beaef6a38d6bf1df8bfab9fc794788158b",
+    "static_simd_instructions": 133,
+    "opcodes": {
+      "i32x4.splat": 2,
+      "i32x4.replace_lane": 6,
+      "v128.const": 12,
+      "i32x4.eq": 2,
+      "v128.and": 2,
+      "i16x8.narrow_i32x4_u": 1,
+      "v128.any_true": 1,
+      "f32x4.splat": 7,
+      "v128.load": 17,
+      "f32x4.mul": 9,
+      "v128.store": 13,
+      "f32x4.div": 4,
+      "f32x4.add": 4,
+      "f32x4.neg": 1,
+      "f32x4.extract_lane": 4,
+      "f32x4.replace_lane": 3,
+      "i32x4.shl": 4,
+      "i32x4.extract_lane": 32,
+      "v128.or": 4,
+      "i32x4.add": 4,
+      "v128.load32_splat": 1
+    }
+  },
+  "bt": {
+    "sha256": "ac044e34a4df094ead5fb6b23303cf74a18ed9787ac7d4a16a3b45f7ad3a9f22",
+    "static_simd_instructions": 3411,
+    "opcodes": {
+      "v128.const": 124,
+      "v128.store": 366,
+      "f64x2.replace_lane": 288,
+      "f64x2.splat": 164,
+      "f64x2.mul": 654,
+      "f64x2.div": 2,
+      "f64x2.extract_lane": 173,
+      "i8x16.shuffle": 93,
+      "v128.load": 681,
+      "v128.load64_splat": 96,
+      "f64x2.add": 344,
+      "f64x2.sub": 375,
+      "i32x4.add": 15,
+      "i32x4.extract_lane": 30,
+      "f64x2.neg": 6
+    }
+  },
+  "cg": {
+    "sha256": "c30806c3f47019050601ef5d1bd6d43557654d7902e6da42efb5c89276931acd",
+    "static_simd_instructions": 54,
+    "opcodes": {
+      "v128.const": 4,
+      "v128.store": 24,
+      "v128.store64_lane": 2,
+      "i32x4.add": 1,
+      "f64x2.splat": 3,
+      "v128.load": 10,
+      "f64x2.mul": 9,
+      "f64x2.add": 1
+    }
+  },
+  "ft": {
+    "sha256": "e97c00f7c4a976b5f0ccc07d084f007b6cf2c995a033c02e35ff0217b5a36798",
+    "static_simd_instructions": 268,
+    "opcodes": {
+      "i32x4.splat": 2,
+      "v128.const": 11,
+      "i32x4.add": 16,
+      "v128.store32_lane": 62,
+      "v128.store": 71,
+      "v128.load64_splat": 1,
+      "v128.load": 76,
+      "f64x2.mul": 2,
+      "f64x2.add": 9,
+      "f64x2.sub": 6,
+      "f64x2.extract_lane": 12
+    }
+  },
+  "lu": {
+    "sha256": "ca54fbc8a22788c2b8f0369fc3091348bc414c32e4e91c84f3e69a1bc7fbc5da",
+    "static_simd_instructions": 3035,
+    "opcodes": {
+      "v128.const": 81,
+      "v128.store": 148,
+      "v128.load": 434,
+      "f64x2.splat": 103,
+      "f64x2.replace_lane": 147,
+      "f64x2.mul": 1041,
+      "f64x2.extract_lane": 470,
+      "f64x2.add": 191,
+      "f64x2.sub": 255,
+      "i32x4.add": 10,
+      "i32x4.extract_lane": 8,
+      "v128.load64_splat": 99,
+      "f64x2.div": 18,
+      "i8x16.shuffle": 26,
+      "f64x2.neg": 2,
+      "i32x4.splat": 2
+    }
+  },
+  "mg": {
+    "sha256": "280e606ae80169e6468bf544f512dfebc3af3327a3f3d2d5619877ecad02c3d5",
+    "static_simd_instructions": 355,
+    "opcodes": {
+      "v128.const": 36,
+      "v128.store": 29,
+      "v128.load": 75,
+      "i32x4.add": 12,
+      "i32x4.splat": 8,
+      "i32x4.replace_lane": 14,
+      "i32x4.sub": 4,
+      "i32x4.lt_u": 4,
+      "v128.and": 4,
+      "i16x8.narrow_i32x4_u": 2,
+      "v128.any_true": 2,
+      "f64x2.add": 61,
+      "v128.load64_splat": 13,
+      "f64x2.splat": 11,
+      "f64x2.mul": 22,
+      "f64x2.sub": 3,
+      "i8x16.shuffle": 2,
+      "f64x2.extract_lane": 16,
+      "f64x2.replace_lane": 16,
+      "i32x4.shl": 7,
+      "i32x4.extract_lane": 14
+    }
+  },
+  "sp": {
+    "sha256": "9de3570e4d6cf245a75cf0db50a9b493ad93eba730e11774b5d1cfff29d2585e",
+    "static_simd_instructions": 3261,
+    "opcodes": {
+      "v128.const": 202,
+      "v128.store": 400,
+      "f64x2.splat": 202,
+      "v128.load64_splat": 16,
+      "f64x2.replace_lane": 28,
+      "v128.load": 716,
+      "i8x16.shuffle": 134,
+      "f64x2.mul": 641,
+      "f64x2.sub": 314,
+      "f64x2.add": 399,
+      "f64x2.extract_lane": 174,
+      "f64x2.neg": 8,
+      "f64x2.convert_low_i32x4_s": 3,
+      "i32x4.add": 3,
+      "f64x2.pmax": 9,
+      "f64x2.div": 11,
+      "f64x2.sqrt": 1
+    }
+  }
+}

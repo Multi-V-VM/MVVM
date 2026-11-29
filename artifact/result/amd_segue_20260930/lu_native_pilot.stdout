@@ -1,0 +1,60 @@
+
+
+ NAS Parallel Benchmarks 3.0 structured OpenMP C version - LU Benchmark
+
+ Size:  64x 64x 64
+ Iterations: 250
+ Time step    1
+ Time step   20
+ Time step   40
+ Time step   60
+ Time step   80
+ Time step  100
+ Time step  120
+ Time step  140
+ Time step  160
+ Time step  180
+ Time step  200
+ Time step  220
+ Time step  240
+ Time step  250
+
+ Verification being performed for class A
+ Accuracy setting for epsilon =  1.0000000000000e-08
+ Comparison of RMS-norms of residual
+           0   7.7902107606689e+02 7.7902107606689e+02 7.2967754797852e-16
+           1   6.3402765259692e+01 6.3402765259693e+01 1.1094741775398e-14
+           2   1.9499249727292e+02 1.9499249727292e+02 1.9094293305919e-14
+           3   1.7845301160418e+02 1.7845301160419e+02 3.8224125230381e-15
+           4   1.8384760349464e+03 1.8384760349464e+03 5.8127288812570e-15
+ Comparison of RMS-norms of solution error
+           0   2.9964085685472e+01 2.9964085685472e+01 8.2996010666400e-15
+           1   2.8194576365004e+00 2.8194576365003e+00 1.0238067870416e-14
+           2   7.3473412698776e+00 7.3473412698775e+00 1.3539044853442e-14
+           3   6.7139225687777e+00 6.7139225687777e+00 3.4395152275948e-15
+           4   7.0715315688391e+01 7.0715315688393e+01 2.2708327993527e-14
+ Comparison of surface integral
+               2.6030925604886e+01 2.6030925604886e+01 8.1888298542875e-16
+ Verification Successful
+
+
+ LU Benchmark Completed
+ Class           =                        A
+ Size            =               64x 64x 64
+ Iterations      =                      250
+ Threads         =                        1
+ Time in seconds =                    44.02
+ Mop/s total     =                  2709.78
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =           3.0 structured
+ Compile date    =              30 Sep 2026
+
+ Compile options:
+    CC           = cc
+    CLINK        = cc
+    C_LIB        = (none)
+    C_INC        = -I../common
+    CFLAGS       = -O3 
+    CLINKFLAGS   = (none)
+    RAND         = (none)

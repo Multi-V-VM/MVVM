@@ -1,0 +1,39 @@
+usage: python -m swebench.harness.run_evaluation [-h] [-d DATASET_NAME]
+                                                 [-s SPLIT]
+                                                 [-i INSTANCE_IDS [INSTANCE_IDS ...]]
+                                                 -p PREDICTIONS_PATH
+                                                 [--max_workers MAX_WORKERS]
+                                                 [--open_file_limit OPEN_FILE_LIMIT]
+                                                 [-t TIMEOUT] -id RUN_ID
+                                                 [--rewrite_reports REWRITE_REPORTS]
+                                                 [--report_dir REPORT_DIR]
+                                                 [--modal MODAL]
+
+Run evaluation harness for the given dataset and predictions.
+
+options:
+  -h, --help            show this help message and exit
+  -d, --dataset_name DATASET_NAME
+                        Name of dataset or path to JSON file. (default: SWE-
+                        bench/SWE-bench_Lite)
+  -s, --split SPLIT     Split of the dataset (default: test)
+  -i, --instance_ids INSTANCE_IDS [INSTANCE_IDS ...]
+                        Instance IDs to run (space separated) (default: None)
+  -p, --predictions_path PREDICTIONS_PATH
+                        Path to predictions file - if 'gold', uses gold
+                        predictions
+  --max_workers MAX_WORKERS
+                        Maximum number of workers (should be <= 75% of CPU
+                        cores) (default: 4)
+  --open_file_limit OPEN_FILE_LIMIT
+                        Open file limit (default: 4096)
+  -t, --timeout TIMEOUT
+                        Timeout (in seconds) for running tests for each
+                        instance (default: 1800)
+  -id, --run_id RUN_ID  Run ID - identifies the run
+  --rewrite_reports REWRITE_REPORTS
+                        Doesn't run new instances, only writes reports for
+                        instances with existing test outputs (default: False)
+  --report_dir REPORT_DIR
+                        Directory to write reports to (default: .)
+  --modal MODAL         Run on Modal (default: False)

@@ -1,0 +1,7 @@
+{
+  "runtime": "wasix",
+  "instance_id": "django__django-11019",
+  "prediction_written": false,
+  "official_evaluation": false,
+  "status": "no_prediction"
+}

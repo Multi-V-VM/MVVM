@@ -1,0 +1,13 @@
+From https://github.com/astropy/astropy
+ * branch            d16bfe05a744909de4b27f5875fe0d4ed41ce607 -> FETCH_HEAD
+{
+  "runtime": "native",
+  "selected": [
+    "astropy__astropy-12907"
+  ],
+  "max_turns": 12,
+  "max_output_tokens_per_turn": 4096,
+  "model": null,
+  "status": "prepared_only",
+  "predictions_ungraded": true
+}

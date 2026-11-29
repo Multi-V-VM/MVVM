@@ -1,0 +1,50 @@
+In file included from /root/MVVM/lib/yalantinglibs/include/ylt/struct_pack/type_trait.hpp:18,
+                 from /root/MVVM/lib/yalantinglibs/include/ylt/struct_pack/calculate_size.hpp:23,
+                 from /root/MVVM/lib/yalantinglibs/include/ylt/struct_pack.hpp:24,
+                 from /root/MVVM/include/wamr_read_write.h:17,
+                 from /root/MVVM/include/wamr_cxl_stream.h:16,
+                 from test/cxl_fork_stream_test.cpp:1:
+/root/MVVM/lib/yalantinglibs/include/ylt/struct_pack/type_calculate.hpp: In function ‘constexpr decltype(auto) struct_pack::detail::get_size_literal()’:
+/root/MVVM/lib/yalantinglibs/include/ylt/struct_pack/type_calculate.hpp:64:58: warning: integer overflow in expression of type ‘int’ results in ‘-1321368961’ [-Woverflow]
+   64 |          static_cast<char>(size / (127 * 127 * 127 * 127 * 127) + 129)}};
+      |                                   ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~
+/root/MVVM/lib/yalantinglibs/include/ylt/struct_pack/type_calculate.hpp:73:58: warning: integer overflow in expression of type ‘int’ results in ‘-1321368961’ [-Woverflow]
+   73 |          static_cast<char>(size / (127 * 127 * 127 * 127 * 127) % 127 + 1),
+      |                                   ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~
+/root/MVVM/lib/yalantinglibs/include/ylt/struct_pack/type_calculate.hpp:74:58: warning: integer overflow in expression of type ‘int’ results in ‘-1321368961’ [-Woverflow]
+   74 |          static_cast<char>(size / (127 * 127 * 127 * 127 * 127 * 127) + 129)}};
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~^~~~~
+/root/MVVM/lib/yalantinglibs/include/ylt/struct_pack/type_calculate.hpp:84:57: warning: integer overflow in expression of type ‘int’ results in ‘-1321368961’ [-Woverflow]
+   84 |         static_cast<char>(size / (127 * 127 * 127 * 127 * 127) % 127 + 1),
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~
+/root/MVVM/lib/yalantinglibs/include/ylt/struct_pack/type_calculate.hpp:85:57: warning: integer overflow in expression of type ‘int’ results in ‘-1321368961’ [-Woverflow]
+   85 |         static_cast<char>(size / (127 * 127 * 127 * 127 * 127 * 127) % 127 + 1),
+      |                                   ~~~~~~~~~~~~~~~~~~~~~~^~~~~
+/root/MVVM/lib/yalantinglibs/include/ylt/struct_pack/type_calculate.hpp:86:57: warning: integer overflow in expression of type ‘int’ results in ‘-1321368961’ [-Woverflow]
+   86 |         static_cast<char>(size / (127 * 127 * 127 * 127 * 127 * 127 * 127) +
+      |                                   ~~~~~~~~~~~~~~~~~~~~~~^~~~~
+In file included from /root/MVVM/lib/yalantinglibs/include/ylt/struct_pack/type_trait.hpp:18,
+                 from /root/MVVM/lib/yalantinglibs/include/ylt/struct_pack/calculate_size.hpp:23,
+                 from /root/MVVM/lib/yalantinglibs/include/ylt/struct_pack.hpp:24,
+                 from /root/MVVM/include/wamr_read_write.h:17,
+                 from /root/MVVM/include/wamr_cxl_stream.h:16,
+                 from src/wamr_cxl_stream.cpp:1:
+/root/MVVM/lib/yalantinglibs/include/ylt/struct_pack/type_calculate.hpp: In function ‘constexpr decltype(auto) struct_pack::detail::get_size_literal()’:
+/root/MVVM/lib/yalantinglibs/include/ylt/struct_pack/type_calculate.hpp:64:58: warning: integer overflow in expression of type ‘int’ results in ‘-1321368961’ [-Woverflow]
+   64 |          static_cast<char>(size / (127 * 127 * 127 * 127 * 127) + 129)}};
+      |                                   ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~
+/root/MVVM/lib/yalantinglibs/include/ylt/struct_pack/type_calculate.hpp:73:58: warning: integer overflow in expression of type ‘int’ results in ‘-1321368961’ [-Woverflow]
+   73 |          static_cast<char>(size / (127 * 127 * 127 * 127 * 127) % 127 + 1),
+      |                                   ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~
+/root/MVVM/lib/yalantinglibs/include/ylt/struct_pack/type_calculate.hpp:74:58: warning: integer overflow in expression of type ‘int’ results in ‘-1321368961’ [-Woverflow]
+   74 |          static_cast<char>(size / (127 * 127 * 127 * 127 * 127 * 127) + 129)}};
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~^~~~~
+/root/MVVM/lib/yalantinglibs/include/ylt/struct_pack/type_calculate.hpp:84:57: warning: integer overflow in expression of type ‘int’ results in ‘-1321368961’ [-Woverflow]
+   84 |         static_cast<char>(size / (127 * 127 * 127 * 127 * 127) % 127 + 1),
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~
+/root/MVVM/lib/yalantinglibs/include/ylt/struct_pack/type_calculate.hpp:85:57: warning: integer overflow in expression of type ‘int’ results in ‘-1321368961’ [-Woverflow]
+   85 |         static_cast<char>(size / (127 * 127 * 127 * 127 * 127 * 127) % 127 + 1),
+      |                                   ~~~~~~~~~~~~~~~~~~~~~~^~~~~
+/root/MVVM/lib/yalantinglibs/include/ylt/struct_pack/type_calculate.hpp:86:57: warning: integer overflow in expression of type ‘int’ results in ‘-1321368961’ [-Woverflow]
+   86 |         static_cast<char>(size / (127 * 127 * 127 * 127 * 127 * 127 * 127) +
+      |                                   ~~~~~~~~~~~~~~~~~~~~~~^~~~~
