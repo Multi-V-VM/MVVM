@@ -1,0 +1,1 @@
+[2026-09-30 18:00:19.713] [error] [wamr.cpp:722] Instantiate wasm module failed. error: WASM module instantiate failed: allocate memory failed

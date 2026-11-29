@@ -1,0 +1,23 @@
+-- Build Configurations:
+     Build as target X86_64
+     CMAKE_BUILD_TYPE Release
+     WAMR Interpreter enabled
+     WAMR AOT enabled
+     WAMR Fast JIT disabled
+     WAMR LLVM ORC JIT disabled
+     Libc builtin enabled
+     Libc WASI enabled
+     Fast interpreter disabled
+     Multiple modules disabled
+     Bulk memory feature enabled
+     Shared memory enabled
+     Thread manager enabled
+     Lib pthread enabled
+     Lib wasi-threads enabled
+     Wakeup of blocking operations enabled
+     SIMD enabled
+     Reference types disabled
+     Module instance context enabled
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /root/MVVM/build-ipdps-iwasm

@@ -1,0 +1,17 @@
+Using gold predictions - ignoring predictions_path
+Running 1 instances...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [01:04<00:00, 64.02s/it]1 ran successfully, 0 failed: 100%|██████████| 1/1 [01:04<00:00, 64.02s/it]1 ran successfully, 0 failed: 100%|██████████| 1/1 [01:04<00:00, 64.02s/it]
+All instances run.
+Total instances: 1
+Instances submitted: 1
+Instances completed: 1
+Instances incomplete: 0
+Instances resolved: 1
+Instances unresolved: 0
+Instances with likely infrastructure failures: 0
+Instances with ambiguous failures: 0
+Instances with empty patches: 0
+Instances with errors: 0
+Unstopped containers: 0
+Unremoved images: 1
+Report written to /root/MVVM/artifact/result/ipdps_glm53/gold_control/gold.mvvm-glm53-gold-control-20260930.json

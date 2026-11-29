@@ -1,0 +1,11 @@
+{
+  "provider": "Zhipu / Z.ai",
+  "model": "glm-5.3",
+  "endpoint": "https://api.z.ai/api/anthropic/v1/messages",
+  "settings_source": "existing Claude settings env; credentials omitted",
+  "server_model_confirmed": true,
+  "documentation": "https://docs.z.ai/guides/llm/glm-5.3",
+  "evaluation_package": "swebench 5.0.2",
+  "evaluation_dataset_url": "https://datasets-server.huggingface.co/rows?dataset=SWE-bench%2FSWE-bench_Lite&config=default&split=test&offset=0&length=10",
+  "docker_version": "29.1.3"
+}

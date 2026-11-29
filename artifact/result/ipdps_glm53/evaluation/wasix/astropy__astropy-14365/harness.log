@@ -1,0 +1,23 @@
+Running 1 instances...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:18<00:00, 18.32s/it]1 ran successfully, 0 failed: 100%|██████████| 1/1 [00:18<00:00, 18.32s/it]1 ran successfully, 0 failed: 100%|██████████| 1/1 [00:18<00:00, 18.32s/it]
+Error in evaluation for astropy__astropy-14365: >>>>> Patch Apply Failed:
+patching file astropy/io/ascii/qdp.py
+Hunk #1 succeeded at 33 with fuzz 4.
+patching file astropy/io/ascii/tests/test_qdp.py
+patch: **** unexpected end of file in patch
+
+Check (logs/run_evaluation/mvvm-glm53-wasix-astropy__astropy-14365-20260930/glm-5.3/astropy__astropy-14365/run_instance.log) for more information.
+All instances run.
+Total instances: 1
+Instances submitted: 1
+Instances completed: 0
+Instances incomplete: 0
+Instances resolved: 0
+Instances unresolved: 0
+Instances with likely infrastructure failures: 0
+Instances with ambiguous failures: 0
+Instances with empty patches: 0
+Instances with errors: 1
+Unstopped containers: 0
+Unremoved images: 1
+Report written to /root/MVVM/artifact/result/ipdps_glm53/evaluation/wasix/astropy__astropy-14365/glm-5.3.mvvm-glm53-wasix-astropy__astropy-14365-20260930.json

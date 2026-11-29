@@ -1,0 +1,22 @@
+Running 1 instances...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:19<00:00, 19.11s/it]1 ran successfully, 0 failed: 100%|██████████| 1/1 [00:19<00:00, 19.11s/it]1 ran successfully, 0 failed: 100%|██████████| 1/1 [00:19<00:00, 19.11s/it]
+Error in evaluation for django__django-10914: >>>>> Patch Apply Failed:
+patching file django/conf/global_settings.py
+patch: **** malformed patch at line 13: diff --git a/docs/ref/settings.txt b/docs/ref/settings.txt
+
+
+Check (logs/run_evaluation/mvvm-glm53-wasix-django__django-10914-20260930/glm-5.3/django__django-10914/run_instance.log) for more information.
+All instances run.
+Total instances: 1
+Instances submitted: 1
+Instances completed: 0
+Instances incomplete: 0
+Instances resolved: 0
+Instances unresolved: 0
+Instances with likely infrastructure failures: 0
+Instances with ambiguous failures: 0
+Instances with empty patches: 0
+Instances with errors: 1
+Unstopped containers: 0
+Unremoved images: 1
+Report written to /root/MVVM/artifact/result/ipdps_glm53/evaluation/wasix/django__django-10914/glm-5.3.mvvm-glm53-wasix-django__django-10914-20260930.json

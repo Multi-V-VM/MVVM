@@ -1,0 +1,9 @@
+Create AoT compiler with:
+  target:        x86_64
+  target cpu:    znver4
+  target triple: x86_64-pc-linux-gnu
+  cpu features:  
+  opt level:     3
+  size level:    3
+  output format: AoT file
+Compile success, file /root/MVVM/artifact/result/amd_segue_20260930/bin/bt.segue.aot was generated.

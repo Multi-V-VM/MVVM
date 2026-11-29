@@ -1,0 +1,55 @@
+
+
+ NAS Parallel Benchmarks 3.0 structured OpenMP C version - BT Benchmark
+
+ No input file inputbt.data. Using compiled defaults
+ Size:  24x 24x 24
+ Iterations: 200   dt:   0.000800
+ Time step    1
+ Time step   20
+ Time step   40
+ Time step   60
+ Time step   80
+ Time step  100
+ Time step  120
+ Time step  140
+ Time step  160
+ Time step  180
+ Time step  200
+ Verification being performed for class W
+ accuracy setting for epsilon =  1.0000000000000e-08
+ Comparison of RMS-norms of residual
+           0 1.1255904093440e+02 1.1255904093440e+02 3.3583151765186e-14
+           1 1.1800075957308e+01 1.1800075957310e+01 2.0819370297092e-13
+           2 2.7103297678457e+01 2.7103297678460e+01 1.0342251064162e-13
+           3 2.4691749376689e+01 2.4691749376690e+01 2.5467224357191e-14
+           4 2.6384278743168e+02 2.6384278743170e+02 8.7901265450409e-14
+ Comparison of RMS-norms of solution error
+           0 4.4196557360080e+00 4.4196557360080e+00 1.0650932800170e-14
+           1 4.6385312600017e-01 4.6385312600020e-01 6.1751775356833e-14
+           2 1.0115517499669e+00 1.0115517499670e+00 1.3148582695293e-13
+           3 9.2358787299438e-01 9.2358787299440e-01 1.6949274784717e-14
+           4 1.0180458377175e+01 1.0180458377180e+01 4.5837714218886e-13
+ Verification Successful
+
+
+ BT Benchmark Completed
+ Class           =                        W
+ Size            =               24x 24x 24
+ Iterations      =                      200
+ Threads         =                        1
+ Time in seconds =                     0.94
+ Mop/s total     =                  8228.15
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =           3.0 structured
+ Compile date    =              30 Sep 2026
+
+ Compile options:
+    CC           = cc
+    CLINK        = cc
+    C_LIB        = (none)
+    C_INC        = -I../common
+    CFLAGS       = -O3 
+    CLINKFLAGS   = (none)
+    RAND         = (none)

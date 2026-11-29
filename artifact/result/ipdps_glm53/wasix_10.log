@@ -1,0 +1,27 @@
+{"instance_id": "astropy__astropy-12907", "returncode": 1, "wall_ms": 234989.00537400914, "prediction_written": false}
+{"instance_id": "astropy__astropy-14182", "returncode": 1, "wall_ms": 516461.75722801127, "prediction_written": false}
+{"instance_id": "astropy__astropy-14365", "returncode": 0, "wall_ms": 229972.24593099963, "prediction_written": true, "patch_applies": false}
+{"instance_id": "astropy__astropy-14995", "returncode": 0, "wall_ms": 235841.63504200114, "prediction_written": true, "patch_applies": false}
+{"instance_id": "astropy__astropy-6938", "returncode": 0, "wall_ms": 304993.2656279998, "prediction_written": true, "patch_applies": false}
+{"instance_id": "astropy__astropy-7746", "returncode": 1, "wall_ms": 343250.3044780169, "prediction_written": false}
+{"instance_id": "django__django-10914", "returncode": 0, "wall_ms": 364933.39078099234, "prediction_written": true, "patch_applies": false}
+{"instance_id": "django__django-10924", "returncode": 1, "wall_ms": 266737.8257770033, "prediction_written": false}
+{"instance_id": "django__django-11001", "returncode": 0, "wall_ms": 326772.86412299145, "prediction_written": true, "patch_applies": false}
+{"instance_id": "django__django-11019", "returncode": 1, "wall_ms": 218134.85614399542, "prediction_written": false}
+{
+  "provider": "zhipu",
+  "model": "glm-5.3",
+  "status": "inference_attempts_complete_ungraded",
+  "selected": [
+    "astropy__astropy-12907",
+    "astropy__astropy-14182",
+    "astropy__astropy-14365",
+    "astropy__astropy-14995",
+    "astropy__astropy-6938",
+    "astropy__astropy-7746",
+    "django__django-10914",
+    "django__django-10924",
+    "django__django-11001",
+    "django__django-11019"
+  ]
+}

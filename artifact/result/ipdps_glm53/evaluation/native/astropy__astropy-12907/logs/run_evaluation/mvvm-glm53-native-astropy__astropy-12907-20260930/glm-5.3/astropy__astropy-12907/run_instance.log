@@ -1,0 +1,29 @@
+2026-09-30 18:34:31,490 - INFO - Creating container for astropy__astropy-12907...
+2026-09-30 18:34:32,416 - INFO - Container for astropy__astropy-12907 created: b78caac471452dc24648b5b03711a4e8b2c4a0d0c048dba9c63a563b0ad2fef3
+2026-09-30 18:34:33,082 - INFO - Container for astropy__astropy-12907 started: b78caac471452dc24648b5b03711a4e8b2c4a0d0c048dba9c63a563b0ad2fef3
+2026-09-30 18:34:33,082 - INFO - Intermediate patch for astropy__astropy-12907 written to logs/run_evaluation/mvvm-glm53-native-astropy__astropy-12907-20260930/glm-5.3/astropy__astropy-12907/patch.diff, now applying to container...
+2026-09-30 18:34:33,200 - INFO - Failed to apply patch to container: git apply --verbose
+2026-09-30 18:34:33,573 - INFO - Failed to apply patch to container: git apply --verbose --3way
+2026-09-30 18:34:33,862 - INFO - Failed to apply patch to container: git apply --verbose --reject
+2026-09-30 18:34:34,094 - INFO - Failed to apply patch to container: patch --batch --forward --fuzz=5 -p1 -i
+2026-09-30 18:34:34,120 - INFO - >>>>> Patch Apply Failed:
+patching file CHANGES.rst
+patch: **** malformed patch at line 22:  
+
+
+2026-09-30 18:34:34,121 - INFO - Traceback (most recent call last):
+  File "/root/MVVM/artifact/tools/swebench-venv/lib/python3.14/site-packages/swebench/harness/run_evaluation.py", line 333, in run_instance
+    raise EvaluationError(
+    ...<3 lines>...
+    )
+swebench.harness.utils.EvaluationError: Error in evaluation for astropy__astropy-12907: >>>>> Patch Apply Failed:
+patching file CHANGES.rst
+patch: **** malformed patch at line 22:  
+
+
+Check (logs/run_evaluation/mvvm-glm53-native-astropy__astropy-12907-20260930/glm-5.3/astropy__astropy-12907/run_instance.log) for more information.
+
+2026-09-30 18:34:34,121 - INFO - Attempting to stop container sweb.eval.astropy__astropy-12907.mvvm-glm53-native-astropy__astropy-12907-20260930...
+2026-09-30 18:34:50,611 - INFO - Container sweb.eval.astropy__astropy-12907.mvvm-glm53-native-astropy__astropy-12907-20260930 stopped successfully.
+2026-09-30 18:34:50,612 - INFO - Attempting to remove container sweb.eval.astropy__astropy-12907.mvvm-glm53-native-astropy__astropy-12907-20260930...
+2026-09-30 18:34:50,776 - INFO - Container sweb.eval.astropy__astropy-12907.mvvm-glm53-native-astropy__astropy-12907-20260930 removed successfully.

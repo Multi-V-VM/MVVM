@@ -1,0 +1,12 @@
+{
+  "module_url": "https://github.com/Multi-V-VM/node-wasix32/releases/download/wasix32/node.wasm",
+  "module_sha256": "3e0b4c9f9c258fef4ecf522bf86c42844d50368138abb86d5c2700775cf84a1d",
+  "module_bytes": 112379740,
+  "dataset_url": "https://datasets-server.huggingface.co/rows?dataset=princeton-nlp%2FSWE-bench_Lite&config=default&split=test&offset=0&length=10",
+  "dataset_sha256": "0502147546193747f5675ad91197f504ecc6d61fe1a4d39392ba7b26b8dfdbf0",
+  "kernel": "7.0.0-mk1+",
+  "native_node": "v22.22.1",
+  "api_credentials_configured": false,
+  "live_inference_completed": false,
+  "node_mvvm_checkpoint_supported_in_test": false
+}

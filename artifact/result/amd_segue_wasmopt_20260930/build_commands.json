@@ -1,0 +1,258 @@
+[
+  {
+    "workload": "linpack",
+    "phase": "wasm_opt",
+    "command": [
+      "/root/MVVM/artifact/tools/binaryen-version_133/bin/wasm-opt",
+      "-O4",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/linpack.wasm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/linpack.o4.wasm"
+    ],
+    "returncode": 0,
+    "build_wall_s": 0.190830167994136,
+    "BINARYEN_CORES": 2
+  },
+  {
+    "workload": "linpack",
+    "phase": "optsegue_aot",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "--enable-segue",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/linpack.optsegue.aot",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/linpack.o4.wasm"
+    ],
+    "returncode": 0,
+    "build_wall_s": 1.3932707060012035,
+    "BINARYEN_CORES": 2
+  },
+  {
+    "workload": "llama",
+    "phase": "wasm_opt",
+    "command": [
+      "/root/MVVM/artifact/tools/binaryen-version_133/bin/wasm-opt",
+      "-O4",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/llama.wasm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/llama.o4.wasm"
+    ],
+    "returncode": 0,
+    "build_wall_s": 0.31348250701557845,
+    "BINARYEN_CORES": 2
+  },
+  {
+    "workload": "llama",
+    "phase": "optsegue_aot",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "--enable-segue",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/llama.optsegue.aot",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/llama.o4.wasm"
+    ],
+    "returncode": 0,
+    "build_wall_s": 1.905033146002097,
+    "BINARYEN_CORES": 2
+  },
+  {
+    "workload": "bt",
+    "phase": "wasm_opt",
+    "command": [
+      "/root/MVVM/artifact/tools/binaryen-version_133/bin/wasm-opt",
+      "-O4",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/bt.wasm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/bt.o4.wasm"
+    ],
+    "returncode": 0,
+    "build_wall_s": 0.5491323409951292,
+    "BINARYEN_CORES": 2
+  },
+  {
+    "workload": "bt",
+    "phase": "optsegue_aot",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "--enable-segue",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/bt.optsegue.aot",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/bt.o4.wasm"
+    ],
+    "returncode": 0,
+    "build_wall_s": 2.762143447995186,
+    "BINARYEN_CORES": 2
+  },
+  {
+    "workload": "cg",
+    "phase": "wasm_opt",
+    "command": [
+      "/root/MVVM/artifact/tools/binaryen-version_133/bin/wasm-opt",
+      "-O4",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/cg.wasm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/cg.o4.wasm"
+    ],
+    "returncode": 0,
+    "build_wall_s": 0.18677125900285318,
+    "BINARYEN_CORES": 2
+  },
+  {
+    "workload": "cg",
+    "phase": "optsegue_aot",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "--enable-segue",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/cg.optsegue.aot",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/cg.o4.wasm"
+    ],
+    "returncode": 0,
+    "build_wall_s": 0.462439558992628,
+    "BINARYEN_CORES": 2
+  },
+  {
+    "workload": "ft",
+    "phase": "wasm_opt",
+    "command": [
+      "/root/MVVM/artifact/tools/binaryen-version_133/bin/wasm-opt",
+      "-O4",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/ft.wasm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/ft.o4.wasm"
+    ],
+    "returncode": 0,
+    "build_wall_s": 0.20471658601309173,
+    "BINARYEN_CORES": 2
+  },
+  {
+    "workload": "ft",
+    "phase": "optsegue_aot",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "--enable-segue",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/ft.optsegue.aot",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/ft.o4.wasm"
+    ],
+    "returncode": 0,
+    "build_wall_s": 1.4233166149933822,
+    "BINARYEN_CORES": 2
+  },
+  {
+    "workload": "lu",
+    "phase": "wasm_opt",
+    "command": [
+      "/root/MVVM/artifact/tools/binaryen-version_133/bin/wasm-opt",
+      "-O4",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/lu.wasm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/lu.o4.wasm"
+    ],
+    "returncode": 0,
+    "build_wall_s": 1.3079112319974229,
+    "BINARYEN_CORES": 2
+  },
+  {
+    "workload": "lu",
+    "phase": "optsegue_aot",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "--enable-segue",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/lu.optsegue.aot",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/lu.o4.wasm"
+    ],
+    "returncode": 0,
+    "build_wall_s": 2.7112454239977524,
+    "BINARYEN_CORES": 2
+  },
+  {
+    "workload": "mg",
+    "phase": "wasm_opt",
+    "command": [
+      "/root/MVVM/artifact/tools/binaryen-version_133/bin/wasm-opt",
+      "-O4",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/mg.wasm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/mg.o4.wasm"
+    ],
+    "returncode": 0,
+    "build_wall_s": 0.37957582902163267,
+    "BINARYEN_CORES": 2
+  },
+  {
+    "workload": "mg",
+    "phase": "optsegue_aot",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "--enable-segue",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/mg.optsegue.aot",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/mg.o4.wasm"
+    ],
+    "returncode": 0,
+    "build_wall_s": 1.9437113059975673,
+    "BINARYEN_CORES": 2
+  },
+  {
+    "workload": "sp",
+    "phase": "wasm_opt",
+    "command": [
+      "/root/MVVM/artifact/tools/binaryen-version_133/bin/wasm-opt",
+      "-O4",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/sp.wasm",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/sp.o4.wasm"
+    ],
+    "returncode": 0,
+    "build_wall_s": 0.7772021940036211,
+    "BINARYEN_CORES": 2
+  },
+  {
+    "workload": "sp",
+    "phase": "optsegue_aot",
+    "command": [
+      "/root/MVVM/artifact/tools/wamr-2.4.5/wamrc",
+      "--target=x86_64",
+      "--cpu=znver4",
+      "--opt-level=3",
+      "--size-level=3",
+      "--enable-segue",
+      "-o",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/sp.optsegue.aot",
+      "/root/MVVM/artifact/result/amd_segue_wasmopt_20260930/bin/sp.o4.wasm"
+    ],
+    "returncode": 0,
+    "build_wall_s": 6.627402804006124,
+    "BINARYEN_CORES": 2
+  }
+]

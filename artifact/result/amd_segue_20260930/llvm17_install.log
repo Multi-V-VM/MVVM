@@ -1,0 +1,90 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Solving dependencies...
+The following packages were automatically installed and are no longer required:
+  libboost-atomic1.90.0 libboost-chrono1.90.0 libboost-container1.90.0
+  libboost-context1.90.0 libboost-date-time1.90.0 libboost-regex1.90.0
+  libboost-serialization1.90.0 pollinate
+Use 'apt autoremove' to remove them.
+The following additional packages will be installed:
+  libclang-cpp17t64 libllvm17t64 llvm-17 llvm-17-linker-tools llvm-17-runtime
+  llvm-17-tools
+Suggested packages:
+  llvm-17-doc
+The following NEW packages will be installed:
+  libclang-cpp17t64 libllvm17t64 llvm-17 llvm-17-dev llvm-17-linker-tools
+  llvm-17-runtime llvm-17-tools
+0 upgraded, 7 newly installed, 0 to remove and 28 not upgraded.
+Need to get 107 MB of archives.
+After this operation, 636 MB of additional disk space will be used.
+Get:1 http://us.archive.ubuntu.com/ubuntu resolute/universe amd64 libllvm17t64 amd64 1:17.0.6-23ubuntu7 [25.9 MB]
+Get:2 http://us.archive.ubuntu.com/ubuntu resolute/universe amd64 libclang-cpp17t64 amd64 1:17.0.6-23ubuntu7 [12.7 MB]
+Get:3 http://us.archive.ubuntu.com/ubuntu resolute/universe amd64 llvm-17-runtime amd64 1:17.0.6-23ubuntu7 [528 kB]
+Get:4 http://us.archive.ubuntu.com/ubuntu resolute/universe amd64 llvm-17-linker-tools amd64 1:17.0.6-23ubuntu7 [1299 kB]
+Get:5 http://us.archive.ubuntu.com/ubuntu resolute/universe amd64 llvm-17 amd64 1:17.0.6-23ubuntu7 [23.7 MB]
+Get:6 http://us.archive.ubuntu.com/ubuntu resolute/universe amd64 llvm-17-tools amd64 1:17.0.6-23ubuntu7 [517 kB]
+Get:7 http://us.archive.ubuntu.com/ubuntu resolute/universe amd64 llvm-17-dev amd64 1:17.0.6-23ubuntu7 [42.4 MB]
+dpkg-preconfigure: unable to re-open stdin: No such file or directory
+Fetched 107 MB in 2s (43.5 MB/s)
+Selecting previously unselected package libllvm17t64:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 504610 files and directories currently installed.)
+Preparing to unpack .../0-libllvm17t64_1%3a17.0.6-23ubuntu7_amd64.deb ...
+Unpacking libllvm17t64:amd64 (1:17.0.6-23ubuntu7) ...
+Selecting previously unselected package libclang-cpp17t64.
+Preparing to unpack .../1-libclang-cpp17t64_1%3a17.0.6-23ubuntu7_amd64.deb ...
+Unpacking libclang-cpp17t64 (1:17.0.6-23ubuntu7) ...
+Selecting previously unselected package llvm-17-runtime.
+Preparing to unpack .../2-llvm-17-runtime_1%3a17.0.6-23ubuntu7_amd64.deb ...
+Unpacking llvm-17-runtime (1:17.0.6-23ubuntu7) ...
+Selecting previously unselected package llvm-17-linker-tools.
+Preparing to unpack .../3-llvm-17-linker-tools_1%3a17.0.6-23ubuntu7_amd64.deb ...
+Unpacking llvm-17-linker-tools (1:17.0.6-23ubuntu7) ...
+Selecting previously unselected package llvm-17.
+Preparing to unpack .../4-llvm-17_1%3a17.0.6-23ubuntu7_amd64.deb ...
+Unpacking llvm-17 (1:17.0.6-23ubuntu7) ...
+Selecting previously unselected package llvm-17-tools.
+Preparing to unpack .../5-llvm-17-tools_1%3a17.0.6-23ubuntu7_amd64.deb ...
+Unpacking llvm-17-tools (1:17.0.6-23ubuntu7) ...
+Selecting previously unselected package llvm-17-dev.
+Preparing to unpack .../6-llvm-17-dev_1%3a17.0.6-23ubuntu7_amd64.deb ...
+Unpacking llvm-17-dev (1:17.0.6-23ubuntu7) ...
+Setting up libllvm17t64:amd64 (1:17.0.6-23ubuntu7) ...
+Setting up llvm-17-tools (1:17.0.6-23ubuntu7) ...
+Setting up llvm-17-runtime (1:17.0.6-23ubuntu7) ...
+Setting up llvm-17-linker-tools (1:17.0.6-23ubuntu7) ...
+Setting up libclang-cpp17t64 (1:17.0.6-23ubuntu7) ...
+Setting up llvm-17 (1:17.0.6-23ubuntu7) ...
+Setting up llvm-17-dev (1:17.0.6-23ubuntu7) ...
+Processing triggers for systemd (259.5-0ubuntu3.4) ...
+Processing triggers for man-db (2.13.1-1build1) ...
+Processing triggers for libc-bin (2.43-2ubuntu2.4) ...
+
+Running kernel seems to be up-to-date.
+
+The processor microcode seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart networkd-dispatcher.service
+ systemctl restart strongswan-starter.service
+ systemctl restart systemd-logind.service
+ systemctl restart unattended-upgrades.service
+ systemctl restart xrdp-sesman.service
+ systemctl restart xrdp.service
+
+No containers need to be restarted.
+
+User sessions running outdated binaries:
+ lightdm @ user manager: (sd-pam)[3711]
+ root @ session #1008: sshd-session[1293893]
+ root @ session #1013: sshd-session[1294225]
+ root @ session #1774: bash[1378005], sshd-session[1377957]
+ root @ session #2: sshd-session[4749]
+ root @ session #6: bash[1937654], codex[13461], node[13454]
+ root @ session #7: sshd-session[13742,14393]
+ root @ session #862: tmux: server[1049266]
+ root @ user manager: bash[1055470], (sd-pam)[4756]
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.

@@ -1,0 +1,35 @@
+latest: Pulling from swebench/sweb.eval.x86_64.astropy_1776_astropy-12907
+20cd02a52216: Pulling fs layer
+3d473160e8e5: Pulling fs layer
+39a945af8df2: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+fd7a87c0b95b: Pulling fs layer
+a4d326e88417: Pulling fs layer
+d07e7f5cb3eb: Pulling fs layer
+0d5a0b21a0f0: Pulling fs layer
+e224261309e8: Pulling fs layer
+6a99d82d9a89: Pulling fs layer
+4f4fb700ef54: Already exists
+4f4fb700ef54: Pull complete
+3d473160e8e5: Download complete
+0d5a0b21a0f0: Download complete
+d07e7f5cb3eb: Download complete
+6a99d82d9a89: Download complete
+ffa365a8bf23: Download complete
+39a945af8df2: Download complete
+39a945af8df2: Pull complete
+20cd02a52216: Download complete
+a4d326e88417: Download complete
+e224261309e8: Download complete
+fd7a87c0b95b: Download complete
+a4d326e88417: Pull complete
+fd7a87c0b95b: Pull complete
+d07e7f5cb3eb: Pull complete
+3d473160e8e5: Pull complete
+6a99d82d9a89: Pull complete
+e224261309e8: Pull complete
+0d5a0b21a0f0: Pull complete
+20cd02a52216: Pull complete
+Digest: sha256:e082963099ed7d5a5f75a0be46e338be36faae33b2cba5289a9ddbd505997f1f
+Status: Downloaded newer image for swebench/sweb.eval.x86_64.astropy_1776_astropy-12907:latest
+docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-12907:latest

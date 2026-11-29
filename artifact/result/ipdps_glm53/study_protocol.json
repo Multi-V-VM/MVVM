@@ -1,0 +1,38 @@
+{
+  "dataset": "SWE-bench Lite test first 10 records",
+  "instances": [
+    "astropy__astropy-12907",
+    "astropy__astropy-14182",
+    "astropy__astropy-14365",
+    "astropy__astropy-14995",
+    "astropy__astropy-6938",
+    "astropy__astropy-7746",
+    "django__django-10914",
+    "django__django-10924",
+    "django__django-11001",
+    "django__django-11019"
+  ],
+  "repetitions_per_runtime_and_instance": 1,
+  "runtimes": [
+    "native Node 22.22.1",
+    "Node WASIX 25.0.0-pre / Wasmer 7.4.2 Cranelift"
+  ],
+  "model": "glm-5.3",
+  "protocol": "Anthropic-compatible Messages",
+  "provider": "Zhipu / Z.ai",
+  "endpoint": "https://api.z.ai/api/anthropic/v1/messages",
+  "max_turns": 24,
+  "max_output_tokens_per_call": 8192,
+  "reasoning_effort": "high",
+  "temperature": 1,
+  "tools": [
+    "list_files",
+    "read_file"
+  ],
+  "last_turn_requests_final_patch": true,
+  "inference_may_run_concurrently_across_clients": true,
+  "pilot_excluded": "12-turn initial integration pilot; different budget",
+  "accuracy_scope": "small fixed convenience subset; not a leaderboard score",
+  "checkpoint_restore": false,
+  "native_vs_wasix_timing": "whole-client observations, not identical model trajectories"
+}

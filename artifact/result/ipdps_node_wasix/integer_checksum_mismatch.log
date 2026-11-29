@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/root/MVVM/artifact/node_wasix/benchmark.py", line 29, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/root/MVVM/artifact/node_wasix/benchmark.py", line 21, in main
+    assert value['checksum']==expected[mode],row
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'runtime': 'native', 'mode': 'compute', 'trial': 0, 'warmup': True, 'command': ['taskset', '-c', '6,8', 'node', '/root/MVVM/artifact/node_wasix/workloads.cjs', 'compute', '/root/MVVM/artifact/result/ipdps_node_wasix/swebench_lite_10.json'], 'returncode': 0, 'wall_ms': 903.083503988455, 'stdout': '{"mode":"compute","checksum":2371999816,"internal_ms":648.972755}\n', 'stderr': '', 'load': (14.06103515625, 14.04296875, 13.01953125)}
