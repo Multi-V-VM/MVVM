@@ -73,3 +73,46 @@ MVVM_restore --target app.wasm \
 The `ReadStream` or owning WAMR process must retain the mapping for the full
 lifetime of the restored execution environment because its linear-memory span
 points into that mapping.
+
+## Memory-path experiment for the IPDPS draft
+
+The fork test also accepts `--copy-restore`, `--producer-cpu N`, and
+`--consumer-cpu N`. The copy mode uses the same serialized descriptor and bytes,
+but allocates an uninitialized private buffer before copying linear memory.
+Both modes compare every restored byte and validate the heap alias; the NUMA
+mode checks 32 sampled pages. A child mutation must be visible through the
+shared view only in view mode.
+
+`artifact/run_cxl_memory_path.py` collects randomized blocks of DRAM/CXL and
+view/copy configurations, plus a CXL prepopulation ablation. It saves every
+invocation, placement check, checksum, timing, and observed host load. It refuses
+to overwrite an existing run and stops on a failed measurement.
+
+```sh
+python3 artifact/run_cxl_memory_path.py \
+  --binary build-cxl/mvvm_cxl_fork_stream_test \
+  --output artifact/result/cxl_memory_path_fresh
+```
+
+Inspect the node and CPU topology before selecting the arguments. Defaults are
+the evaluated host's nodes 0/1 and producer/consumer CPUs 2/4. The runner binds
+private allocations to node 0, while the checkpoint mapping has its own policy.
+
+`restore_ms` measures descriptor decoding and memory-instance reconstruction;
+`first_touch_ms` reads one byte per 4 KiB page afterward. `handoff_ms` starts at
+serialization and ends after that touch pass, including consumer polling and
+scheduling. `region_setup_ms` is excluded from it. The separate byte-sum scan is
+not a STREAM bandwidth test. Source setup and `fork` are outside the handoff
+interval. No AOT code, portable call frames, WASI resources, independent host
+mapping, or distributed ownership service is exercised by this microbenchmark.
+
+The September 30 run contains 600 measured cases and 20 warmups under
+`artifact/result/ipdps_cxl_20260930/runs`. An earlier exploratory directory uses
+a zero-initialized copying buffer and is excluded from the paper. Build flags,
+source/binary hashes, and hardware evidence accompany the final data.
+
+The current System-RAM stream is shared through an inherited `memfd` in this
+test. Independent processes need an explicit descriptor transfer mechanism;
+separate hosts need a real shared/reassigned physical extent. Ordinary files,
+same-host mappings, and DAX attributes alone do not establish a multi-host CXL
+pool or persistent recovery.
