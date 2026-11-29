@@ -50,6 +50,12 @@ if(MVVM_ENABLE_DWARF_RUNTIME)
     add_subdirectory(dwarf)
 endif()
 
+option(MVVM_ENABLE_WASIX_RUNNER
+       "Build mvvm_wasix, the WASIX (wasix_32v1) runner and unkernel init" OFF)
+if(MVVM_ENABLE_WASIX_RUNNER)
+    add_subdirectory(wasix)
+endif()
+
 if(NOT MVVM_ENABLE_LEGACY_RUNTIME)
     return()
 endif()
