@@ -1,0 +1,4 @@
+# Guests built by build.sh: name and linear-memory size in bytes (fixed:
+# initial = max, so a snapshot always fits the instance it is restored into).
+life      8388608
+ptxbench  33554432

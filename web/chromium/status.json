@@ -1,0 +1,33 @@
+{
+  "repo": "https://github.com/Multi-V-VM/chromium-wasix32",
+  "guests": [
+    {
+      "name": "chromium_wasix_paint",
+      "file": "../chromium_wasix_paint.wasm",
+      "title": "Chromium's Skia (CPU raster, wasm32-wasix) — chromium_wasix_paint.wasm",
+      "size": [1024, 640],
+      "verifyFrame": 119
+    },
+    {
+      "name": "hgcdemo",
+      "file": "../hgcdemo.wasm",
+      "title": "hgcdemo — the same layer structure painted in plain C (test/hetgpu/hgcdemo.c)",
+      "size": [1024, 640],
+      "verifyFrame": 119
+    }
+  ],
+  "milestones": [
+    { "name": "Compositor: hgc layers → PTX kernels → hetGPU → canvas", "state": "done",
+      "note": "MVVM test/hetgpu/hgc: affine + opacity + clip, bilinear, premultiplied src-over; bit-identical on WebGPU, Vulkan (RTX 5090), lavapipe and SwiftShader" },
+    { "name": "MVVM reactor host: WASI subset, mvvm.present, snapshots between frames", "state": "done",
+      "note": "web/mvvm-hetgpu.js (reactor: true) and mvvm_hetgpu_runner --reactor; snapshots move between the browser and native MVVM both ways" },
+    { "name": "Chromium toolchain: target_os = \"wasix\" with Chromium's own gn/ninja, clang 21, wasix-libc", "state": "done",
+      "note": "3384 ninja steps, 2853 wasm32 objects; a clean rebuild is byte-identical" },
+    { "name": "//base + //url + ICU on MVVM (chromium_wasix_smoke.wasm, 5.9 MB)", "state": "done",
+      "note": "CommandLine, Time, strings, SHA1/Base64, JSON, FilePath/File, base::Thread + RunLoop, ThreadPool (16 tasks), ICU data, GURL: ALL CHECKS PASSED under MVVM's mvvm_wasix (with epoll/eventfd added) and wasmer" },
+    { "name": "//skia CPU raster → paint guest on hgc (chromium_wasix_paint.wasm, 7.4 MB)", "state": "done",
+      "note": "Skia m160 + FreeType, 6 layers, 7 PTX launches per frame; this page's default guest" },
+    { "name": "cc/viz software compositor output into hgc; wasm32-wasix Rust toolchain", "state": "next", "note": "" },
+    { "name": "Blink + V8 (jitless) + mojo in one WASIX32 process (headless_shell)", "state": "planned", "note": "" }
+  ]
+}

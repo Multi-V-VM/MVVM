@@ -73,3 +73,33 @@ if(MVVM_BUILD_DWARF_TESTS)
     add_test(NAME mvvm_dwarf_checkpoint_round_trip
              COMMAND mvvm_dwarf_checkpoint_test)
 endif()
+
+if(MVVM_BUILD_HETGPU)
+    find_package(OpenSSL REQUIRED)
+    if(NOT MVVM_HETGPU_DIR)
+        message(FATAL_ERROR "MVVM_BUILD_HETGPU needs -DMVVM_HETGPU_DIR=<hetGPU checkout>")
+    endif()
+    if(MVVM_HETGPU_LIBRARY)
+        set(_hetgpu_lib "${MVVM_HETGPU_LIBRARY}")
+    else()
+        find_program(MVVM_CARGO cargo REQUIRED)
+        set(_hetgpu_target "${CMAKE_BINARY_DIR}/hetgpu-target")
+        set(_hetgpu_lib "${_hetgpu_target}/release/libhetgpu_wgpu.a")
+        add_custom_target(hetgpu_wgpu_build
+            COMMAND ${CMAKE_COMMAND} -E env CARGO_TARGET_DIR=${_hetgpu_target}
+                    ${MVVM_CARGO} build --release -p hetgpu_wgpu
+                    --manifest-path ${MVVM_HETGPU_DIR}/Cargo.toml
+            BYPRODUCTS "${_hetgpu_lib}"
+            USES_TERMINAL VERBATIM)
+    endif()
+    add_executable(mvvm_hetgpu_runner "${PROJECT_SOURCE_DIR}/src/hetgpu_runner.cpp")
+    if(TARGET hetgpu_wgpu_build)
+        add_dependencies(mvvm_hetgpu_runner hetgpu_wgpu_build)
+    endif()
+    target_include_directories(mvvm_hetgpu_runner PRIVATE
+        "${PROJECT_SOURCE_DIR}/include"
+        "${MVVM_HETGPU_DIR}/hetgpu_wgpu/include"
+        "${WAMR_ROOT_DIR}/core/iwasm/include")
+    target_link_libraries(mvvm_hetgpu_runner PRIVATE
+        mvvm_wamr_runtime "${_hetgpu_lib}" OpenSSL::Crypto dl pthread m rt util gcc_s)
+endif()

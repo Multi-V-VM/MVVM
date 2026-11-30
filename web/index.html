@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MVVM × hetGPU — wasm32 calling PTX on WebGPU</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main>
+  <h1>MVVM × hetGPU</h1>
+  <p class="dim">A wasm32 guest calls CUDA PTX kernels through <code>hetgpu.*</code> imports. MVVM runs it natively (WAMR + wgpu/Vulkan) or in this
+    page (WebAssembly + WebGPU); both translate the same PTX to WGSL, and a checkpoint taken on one host resumes on the other.</p>
+  <div class="pipeline mono"><span>life.c / ptxbench.c</span>→<span>wasm32 + Asyncify</span>→<span>hetgpu.module_load(PTX)</span>→<span>ptx_wgsl (wasm)</span>→<span>WGSL</span>→<span>WebGPU</span></div>
+  <p class="mono dim" id="device">WebGPU: probing…</p>
+
+  <section>
+    <h2>MVVM runtimes on this site</h2>
+    <div class="cards">
+      <a class="card" href="/claude/?runtime=mvvm"><span class="tag live">live</span><b>WASIX32 Node.js on MVVM</b>
+        <span class="dim">Linux (unkernel) compiled to wasm boots in the page with MVVM as PID 1; MVVM runs the AOT-compiled WASIX32 <code>node.wasm</code>.</span></a>
+      <a class="card" href="/claude/?runtime=mvvm"><span class="tag live">live</span><b>Claude Code on MVVM</b>
+        <span class="dim">Claude Code's CLI on that WASIX32 Node.js, in a terminal in the page. Pick "unkernel Linux + MVVM init" (preselected by this link).</span></a>
+      <a class="card" href="#life"><span class="tag live">live</span><b>wasm32 → PTX on WebGPU</b>
+        <span class="dim">This page: hetGPU kernels called from a wasm guest, with checkpoint/restore between the browser and native MVVM.</span></a>
+      <a class="card" href="./chromium/" id="chromium-card"><span class="tag">in progress</span><b>Chromium on WASIX32 (Chromium in Chromium)</b>
+        <span class="dim">Chromium's <code>//base</code>, ICU and Skia built for <code>wasm32-wasix</code>: Skia paints in MVVM, PTX kernels composite
+          the layers on hetGPU, MVVM presents them to a WebGPU canvas, bit-identical to native. No Blink/V8 yet.</span></a>
+    </div>
+  </section>
+
+  <section id="banner"><b class="bad">WebGPU is not available.</b> <span id="banner-msg"></span>
+    Use a recent Chrome or Edge (WebGPU on by default), or Firefox Nightly / Safari Technology Preview with WebGPU enabled.</section>
+
+  <section id="life">
+    <h2>Game of Life on PTX kernels — with live migration</h2>
+    <div class="grid">
+      <div>
+        <canvas id="board" width="256" height="192"></canvas>
+        <div class="row mono dim"><span id="gen">generation –</span><span id="verdict"></span></div>
+      </div>
+      <div>
+        <div class="row">
+          <label>width<input id="w" type="number" value="256" min="16" max="1024"></label>
+          <label>height<input id="h" type="number" value="192" min="16" max="1024"></label>
+          <label>generations<input id="gens" type="number" value="2000" min="1"></label>
+          <label>frame every<input id="every" type="number" value="4" min="1"></label>
+          <label>seed<input id="seed" type="number" value="11"></label>
+        </div>
+        <div class="row">
+          <button class="primary" id="run">Run</button>
+          <button id="checkpoint" disabled>Checkpoint</button>
+          <button id="stop" disabled>Stop</button>
+        </div>
+        <div class="row">
+          <button id="resume" disabled>Resume last snapshot</button>
+          <button id="download" disabled>Download snapshot</button>
+          <button id="upload">Restore from file…</button>
+          <button id="sample">Restore native snapshot</button>
+          <input id="file" type="file" accept=".mvvmhg,.bin" hidden>
+        </div>
+        <dl id="snapinfo" class="mono"></dl>
+        <p class="dim">Resume a downloaded snapshot on native MVVM with<br>
+          <code>mvvm_hetgpu_runner --restore life.mvvmhg life.wasm</code></p>
+      </div>
+    </div>
+    <pre class="log" id="life-log"></pre>
+  </section>
+
+  <section>
+    <h2>PTX kernel benchmark</h2>
+    <p class="dim">The same <code>ptxbench.wasm</code> guest; each kernel is checked against a CPU reference inside the guest, then timed.</p>
+    <div class="row">
+      <label>vector n<input id="vec" type="number" value="2097152"></label>
+      <label>matrix n<input id="mat" type="number" value="1024"></label>
+      <label>bodies<input id="bodies" type="number" value="16384"></label>
+      <label>reps<input id="reps" type="number" value="20"></label>
+      <button class="primary" id="bench">Run benchmark</button>
+    </div>
+    <div class="scroll"><table id="bench-table" class="mono"><thead></thead><tbody></tbody></table></div>
+    <p class="dim" id="bench-note"></p>
+    <pre class="log" id="bench-log" style="height:120px"></pre>
+  </section>
+
+  <p class="dim">Source: <a href="https://github.com/Multi-V-VM/MVVM">Multi-V-VM/MVVM</a> (<code>web/</code>, <code>src/hetgpu_runner.cpp</code>,
+    <code>test/hetgpu/</code>) and <a href="https://github.com/vickiegpt/hetGPU">vickiegpt/hetGPU</a> (<code>ptx_wgsl</code>, <code>hetgpu_wgpu</code>, <code>hetgpu_web</code>).</p>
+</main>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

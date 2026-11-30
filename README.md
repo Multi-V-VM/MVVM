@@ -80,6 +80,17 @@ see the [platform follow-up](docs/NVIDIA_CC.md#dwarf-integration-follow-up).
 After the comparison, the GPU was restored to CC-On and the combined smoke
 test passed again in TDX.
 
+## hetGPU: PTX from Wasm, natively and in the browser
+
+`mvvm_hetgpu_runner` runs wasm32 guests that launch CUDA PTX through
+[hetGPU](https://github.com/vickiegpt/hetGPU) (PTX → WGSL on Vulkan, Metal or
+DX12). `web/mvvm-hetgpu.js` runs the same guests in a browser on WebGPU. Both
+write the same snapshots, so a guest moves between the browser and native
+MVVM and between GPUs. The hgc compositor lets reactor guests, including
+[Chromium's Skia built for wasm32-wasix](https://github.com/Multi-V-VM/chromium-wasix32),
+present frames to a canvas. Live demo: <https://asplos.dev/MVVM/>. Build
+and tests: [docs/HETGPU.md](docs/HETGPU.md).
+
 ## DWARF checkpoint completeness
 
 The runtime now checks an independent compiler-emitted inventory before accepting

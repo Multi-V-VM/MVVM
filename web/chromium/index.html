@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chromium on WASIX32 — rendered by MVVM + hetGPU</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+  #screen { image-rendering: auto; background: #fff; aspect-ratio: 1024 / 640; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 4px 12px; margin: 8px 0; }
+  .stats div { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  ol.milestones { margin: 8px 0 0; padding-left: 20px; }
+  ol.milestones li { margin: 4px 0; }
+  .state { font-size: 11px; border: 1px solid var(--line); border-radius: 10px; padding: 0 6px; margin-right: 6px; color: var(--dim); }
+  .state.done { color: var(--ok); border-color: var(--ok); }
+  .state.progress { color: var(--acc); border-color: var(--acc); }
+  select { background: #0b0f14; color: var(--fg); border: 1px solid var(--line); border-radius: 6px; padding: 4px 6px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="dim"><a href="../">← MVVM × hetGPU</a></p>
+  <h1>Chromium on WASIX32 — rendered by MVVM + hetGPU</h1>
+  <p class="dim">Chromium's Skia, built for <code>wasm32-wasix</code> with Chromium's own toolchain, paints a page's layers on the CPU and hands them to <b>hgc</b>, a compositor whose kernels are CUDA PTX. MVVM runs the
+    guest; hetGPU translates the PTX to WGSL and runs it on WebGPU here (or Vulkan/Metal/DX12 natively), and <code>mvvm.present</code> copies the
+    composited frame from GPU memory straight into this canvas. Every frame is a pure function of its number, so the browser and native MVVM
+    must agree bit for bit, and the guest can be checkpointed between frames and resumed on the other host.</p>
+  <div class="pipeline mono"><span>paint (wasm32)</span>→<span>hgc layers</span>→<span>hetgpu.launch(PTX)</span>→<span>ptx_wgsl → WGSL</span>→<span>WebGPU compute</span>→<span>copyBufferToTexture</span>→<span>canvas</span></div>
+  <p class="mono dim" id="device">WebGPU: probing…</p>
+
+  <section id="banner"><b class="bad">WebGPU is not available.</b> <span id="banner-msg"></span>
+    Below is frame 119 as rendered by native MVVM. Use a recent Chrome or Edge to run it here.
+    <img id="poster" alt="frame 119 rendered by native MVVM" style="width:100%;margin-top:8px;border-radius:4px"></section>
+
+  <section>
+    <div class="row">
+      <label>guest<select id="guest"></select></label>
+      <button class="primary" id="play" disabled>Play</button>
+      <button id="step" disabled>Step</button>
+      <button id="checkpoint" disabled>Checkpoint</button>
+      <button id="resume" disabled>Resume snapshot (new instance)</button>
+      <label style="flex-direction:row;gap:4px;align-items:center"><input id="fallback" type="checkbox">resume on the fallback (CPU) adapter</label>
+      <button id="download" disabled>Download snapshot</button>
+      <button id="native" disabled>Restore native snapshot</button>
+      <button id="verify" disabled>Verify against native</button>
+    </div>
+    <canvas id="screen" width="1024" height="640"></canvas>
+    <div class="stats mono dim">
+      <div>frame <span id="frame">–</span></div>
+      <div><span id="fps">–</span> fps</div>
+      <div>kernel launches <span id="launches">–</span></div>
+      <div>paint+composite <span id="ms">–</span> ms</div>
+      <div id="origin">fresh instance</div>
+    </div>
+    <dl class="mono" id="verdict"></dl>
+    <pre class="log" id="log" style="height:150px"></pre>
+  </section>
+
+  <section>
+    <h2>Port status</h2>
+    <p class="dim">Goal: Chromium (Blink, V8 jitless, //cc) built for <code>wasm32-wasix</code> and run by MVVM inside this browser, with its
+      compositor output going through hgc and hetGPU as above. So far <code>//base</code>, <code>//url</code>, ICU and Skia run; there is no
+      Blink, V8 or mojo yet, so the page above is drawn by Skia calls in <code>tools/wasix/paint_main.cc</code>, not by HTML layout.
+      Patches, scripts and results: <a id="repo" href="https://github.com/Multi-V-VM/chromium-wasix32">Multi-V-VM/chromium-wasix32</a>.</p>
+    <ol class="milestones" id="milestones"></ol>
+  </section>
+
+  <p class="dim">Source: <a href="https://github.com/Multi-V-VM/MVVM">Multi-V-VM/MVVM</a> (<code>test/hetgpu/hgc</code>, <code>test/hetgpu/hgcdemo.c</code>,
+    <code>web/</code>, <code>src/hetgpu_runner.cpp</code>), <a href="https://github.com/Multi-V-VM/chromium-wasix32">Multi-V-VM/chromium-wasix32</a>
+    and <a href="https://github.com/vickiegpt/hetGPU">vickiegpt/hetGPU</a>. Native:
+    <code>mvvm_hetgpu_runner --reactor --frames 120 --frame-png f.png chromium_wasix_paint.wasm 1024 640</code></p>
+</main>
+<script type="module" src="./chromium.js"></script>
+</body>
+</html>
